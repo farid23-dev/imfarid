@@ -10,19 +10,31 @@ export default function AdminLayout() {
   const navigate = useNavigate();
 
   useEffect(() => {
+    let cancelled = false;
+
     const checkAuth = async () => {
       const valid = await verifyToken();
+      if (cancelled) return;
+
       if (!valid) {
-        navigate("/admin/login");
+        // Clear stale/invalid token so login page does not bounce back here
+        logout();
+        navigate("/admin/login", { replace: true });
+        return;
       }
+
       setLoading(false);
     };
+
     checkAuth();
+    return () => {
+      cancelled = true;
+    };
   }, [navigate]);
 
   const handleLogout = () => {
     logout();
-    navigate("/admin/login");
+    navigate("/admin/login", { replace: true });
   };
 
   if (loading) {

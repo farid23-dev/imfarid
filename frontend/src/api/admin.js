@@ -70,7 +70,12 @@ export async function verifyToken() {
     const response = await fetch(`${API_URL}/auth/verify`, {
       headers: authHeaders(),
     });
-    return response.ok;
+    if (!response.ok) {
+      // Drop expired/invalid tokens so auth screens cannot redirect-loop
+      logout();
+      return false;
+    }
+    return true;
   } catch {
     return false;
   }

@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { login, isAuthenticated } from "../../api/admin";
+import { login, logout, verifyToken } from "../../api/admin";
 import CustomCursor from "../../components/CustomCursor";
 import "../../styles/admin.css";
 
@@ -8,12 +8,30 @@ export default function AdminLogin() {
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+  const [checking, setChecking] = useState(true);
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (isAuthenticated()) {
-      navigate("/admin");
-    }
+    let cancelled = false;
+
+    const checkExistingSession = async () => {
+      const valid = await verifyToken();
+      if (cancelled) return;
+
+      if (valid) {
+        navigate("/admin", { replace: true });
+        return;
+      }
+
+      // Stale token would otherwise cause /admin ↔ /admin/login reload loop
+      logout();
+      setChecking(false);
+    };
+
+    checkExistingSession();
+    return () => {
+      cancelled = true;
+    };
   }, [navigate]);
 
   const handleSubmit = async (e) => {
@@ -23,13 +41,21 @@ export default function AdminLogin() {
 
     try {
       await login(password);
-      navigate("/admin");
+      navigate("/admin", { replace: true });
     } catch (err) {
       setError(err.message || "Login failed");
     } finally {
       setLoading(false);
     }
   };
+
+  if (checking) {
+    return (
+      <div className="admin-loading">
+        <div className="admin-loading__spinner"></div>
+      </div>
+    );
+  }
 
   return (
     <div className="admin-login">

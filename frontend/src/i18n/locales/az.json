@@ -76,20 +76,49 @@
     "forSale": "Satılır",
     "seeMore": "Daha çox layihə"
   },
+  "results": {
+    "label": "Sübut",
+    "title": "Mühəndislik + Media Buying",
+    "subtitle": "Məhsul hazırlığını pullu trafiklə birləşdirirəm — izləmə, landing page-lər və kampaniya əməliyyatları bir yerdə.",
+    "cta": "Böyümə işi haqqında danışaq",
+    "items": {
+      "tracking": {
+        "metric": "GTM + CAPI",
+        "title": "Media buyer-lərin etibar etdiyi ölçmə",
+        "text": "Google Ads optimallaşdırmasının təmiz, server tərəfli konversiya məlumatı üzərində işləməsi üçün xüsusi Google Tag Manager və Conversion API qurulumları."
+      },
+      "performance": {
+        "metric": "CPA · ROI · LTV",
+        "title": "Miqyasda performans kampaniyaları",
+        "text": "Google Ads, Meta, Microsoft Ads və UAC üzrə yüksək büdcəli əldəetmə — CPA, ROI və lifetime value göstəricilərinə görə optimallaşdırılır."
+      },
+      "fullstackAds": {
+        "metric": "Build + Buy",
+        "title": "Tam funnel nəzarəti",
+        "text": "Next.js/React landing page-lərdən və affiliate izləmədən canlı kampaniya iterasiyasına qədər — daha az əl dəyişməsi, daha sürətli geribildirim."
+      }
+    }
+  },
   "contact": {
     "label": "Əlaqə",
     "title": "Gəlin birlikdə işləyək",
     "subtitle": "Layihəniz var və ya əməkdaşlıq etmək istəyirsiniz? İstənilən vaxt yazın.",
     "email": "E-poçt",
+    "emailValue": "Poçt tətbiqini aç",
+    "form": "Əlaqə formu",
+    "formValue": "Mesaj göndər",
     "phone": "Telefon",
     "telegram": "Telegram",
     "whatsapp": "WhatsApp",
+    "whatsappValue": "WhatsApp-da yazın",
     "location": "Yerləşmə",
     "locationValue": "Bakı, Azərbaycan",
     "findMe": "Məni tapın"
   },
   "footer": {
     "tagline": "Nəticə verən məhsullar quran full-stack developer, media buyer və gələcək Android mühəndisi.",
+    "contactForm": "Əlaqə formu",
+    "emailCta": "E-poçt göndər",
     "quickLinks": "Sürətli keçidlər",
     "contact": "Əlaqə",
     "rights": "Bütün hüquqlar qorunur."
@@ -217,9 +246,11 @@
     "connectTitle": "Gəlin əlaqə saxlayaq",
     "connectText": "Yeni layihələr, əməkdaşlıqlar və bacarıqlarımı tətbiq edə biləcəyim imkanlar mənə həmişə maraqlıdır. İstər sualınız olsun, istərsə sadəcə salam yazın — mümkün qədər tez cavab verəcəyəm!",
     "email": "E-poçt",
+    "emailValue": "Poçt tətbiqini aç",
     "phone": "Telefon",
     "telegram": "Telegram",
     "whatsapp": "WhatsApp",
+    "whatsappValue": "WhatsApp-da yazın",
     "location": "Yerləşmə",
     "locationValue": "Bakı, Azərbaycan",
     "findMe": "Məni tapın",
@@ -306,6 +337,11 @@
       "title": "Bloq — Full-Stack Development və Google Ads | Farid İsmayılov",
       "description": "Farid İsmayılovdan veb development, Android, AI alətləri və rəqəmsal böyümə haqqında yazılar."
     }
+  },
+  "floating": {
+    "groupLabel": "Sürətli əlaqə",
+    "whatsapp": "WhatsApp-da yazın",
+    "call": "İndi zəng edin"
   },
   "common": {
     "loading": "Yüklənir...",

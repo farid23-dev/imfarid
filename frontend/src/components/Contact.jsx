@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { SOCIAL_LINKS } from "../constants/social";
+import { Link } from "react-router-dom";
+import { SOCIAL_LINKS, openEmail } from "../constants/social";
 import TelegramIcon from "./TelegramIcon";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { useLanguage } from "../i18n/LanguageContext";
@@ -41,28 +42,25 @@ export default function Contact() {
 
         <div className="contact__content">
           <div className="contact__info">
-            <a href="mailto:ismayilovf@outlook.com" className="contact__card">
+            <Link to="/contact" className="contact__card">
               <div className="contact__card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <rect x="2" y="4" width="20" height="16" rx="2"/>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
                 </svg>
               </div>
               <div className="contact__card-text">
-                <span className="contact__card-label">{t("contact.email")}</span>
-                <span className="contact__card-value">ismayilovf@outlook.com</span>
+                <span className="contact__card-label">{t("contact.form")}</span>
+                <span className="contact__card-value">{t("contact.formValue")}</span>
               </div>
-            </a>
+            </Link>
 
-            <a href={SOCIAL_LINKS.phone} className="contact__card">
+            <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="contact__card">
               <div className="contact__card-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
+                <WhatsAppIcon size={24} />
               </div>
               <div className="contact__card-text">
-                <span className="contact__card-label">{t("contact.phone")}</span>
-                <span className="contact__card-value">{SOCIAL_LINKS.phoneDisplay}</span>
+                <span className="contact__card-label">{t("contact.whatsapp")}</span>
+                <span className="contact__card-value">{t("contact.whatsappValue")}</span>
               </div>
             </a>
 
@@ -76,15 +74,18 @@ export default function Contact() {
               </div>
             </a>
 
-            <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="contact__card">
+            <button type="button" className="contact__card" onClick={openEmail}>
               <div className="contact__card-icon">
-                <WhatsAppIcon size={24} />
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
               </div>
               <div className="contact__card-text">
-                <span className="contact__card-label">{t("contact.whatsapp")}</span>
-                <span className="contact__card-value">{SOCIAL_LINKS.phoneDisplay}</span>
+                <span className="contact__card-label">{t("contact.email")}</span>
+                <span className="contact__card-value">{t("contact.emailValue")}</span>
               </div>
-            </a>
+            </button>
 
             <div className="contact__card">
               <div className="contact__card-icon">

@@ -1,0 +1,170 @@
+.floating-contact {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 95;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 0.75rem;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.floating-contact.is-ready {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.floating-contact__btn {
+  position: relative;
+  width: 3.25rem;
+  height: 3.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: #041018;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.floating-contact.is-ready .floating-contact__btn--whatsapp {
+  animation: floatingPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+}
+
+.floating-contact.is-ready .floating-contact__btn--call {
+  animation: floatingPop 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.18s both;
+}
+
+.floating-contact__btn--whatsapp {
+  background: linear-gradient(145deg, #25d366 0%, #128c7e 100%);
+}
+
+.floating-contact__btn--call {
+  background: linear-gradient(145deg, #00e5ff 0%, #2ef2c8 100%);
+}
+
+.floating-contact__icon {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  animation: floatingBob 2.8s ease-in-out infinite;
+}
+
+.floating-contact__btn--call .floating-contact__icon {
+  animation-delay: 0.4s;
+}
+
+.floating-contact__pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid rgba(37, 211, 102, 0.55);
+  animation: floatingPulse 2.4s ease-out infinite;
+  pointer-events: none;
+}
+
+.floating-contact__pulse--delay {
+  animation-delay: 1.2s;
+}
+
+.floating-contact__pulse--call {
+  border-color: rgba(0, 229, 255, 0.5);
+  animation-duration: 2.6s;
+}
+
+.floating-contact__tooltip {
+  position: absolute;
+  left: calc(100% + 0.7rem);
+  top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  background: rgba(8, 12, 20, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.floating-contact__btn:hover,
+.floating-contact__btn:focus-visible {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+  outline: none;
+}
+
+.floating-contact__btn:hover .floating-contact__tooltip,
+.floating-contact__btn:focus-visible .floating-contact__tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+@keyframes floatingPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.55);
+    opacity: 0;
+  }
+}
+
+@keyframes floatingBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes floatingPop {
+  from {
+    opacity: 0;
+    transform: scale(0.6) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (min-width: 900px) {
+  .floating-contact {
+    left: 2rem;
+    bottom: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .floating-contact__tooltip {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-contact,
+  .floating-contact__btn,
+  .floating-contact__icon,
+  .floating-contact__pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .floating-contact {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+}

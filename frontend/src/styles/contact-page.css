@@ -142,11 +142,16 @@
   display: flex;
   align-items: center;
   gap: 0.85rem;
+  width: 100%;
   padding: 1rem;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 12px;
-  transition: background 0.3s ease, border-color 0.3s ease;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
   min-width: 0;
 }
 
@@ -156,12 +161,14 @@
     padding: 1.25rem;
   }
 
-  a.contact-page__card:hover {
+  a.contact-page__card:hover,
+  button.contact-page__card:hover {
     transform: translateX(5px);
   }
 }
 
-a.contact-page__card:hover {
+a.contact-page__card:hover,
+button.contact-page__card:hover {
   background: rgba(255, 255, 255, 0.06);
   border-color: rgba(46, 242, 200, 0.3);
 }

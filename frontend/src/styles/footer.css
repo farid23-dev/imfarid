@@ -91,12 +91,19 @@
   color: rgba(255, 255, 255, 0.5);
 }
 
-.footer__contact-list a {
+.footer__contact-list a,
+.footer__text-btn {
   color: rgba(255, 255, 255, 0.5);
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
   transition: color 0.2s ease;
 }
 
-.footer__contact-list a:hover {
+.footer__contact-list a:hover,
+.footer__text-btn:hover {
   color: var(--cyan);
 }
 

@@ -76,20 +76,49 @@
     "forSale": "For sale",
     "seeMore": "See More Projects"
   },
+  "results": {
+    "label": "Proof",
+    "title": "Engineering + Media Buying",
+    "subtitle": "I connect product builds with paid acquisition — tracking, landing pages, and campaign ops under one owner.",
+    "cta": "Talk about growth work",
+    "items": {
+      "tracking": {
+        "metric": "GTM + CAPI",
+        "title": "Measurement that media buyers trust",
+        "text": "Custom Google Tag Manager and Conversion API setups so Google Ads optimization runs on clean, server-side conversion data."
+      },
+      "performance": {
+        "metric": "CPA · ROI · LTV",
+        "title": "Performance campaigns at scale",
+        "text": "High-budget acquisition across Google Ads, Meta, Microsoft Ads, and UAC — optimized against CPA, ROI, and lifetime value."
+      },
+      "fullstackAds": {
+        "metric": "Build + Buy",
+        "title": "Full-stack funnel ownership",
+        "text": "From Next.js/React landing pages and affiliate tracking to live campaign iteration — fewer handoffs, faster feedback loops."
+      }
+    }
+  },
   "contact": {
     "label": "Get In Touch",
     "title": "Let's Work Together",
     "subtitle": "Have a project in mind or want to collaborate? Reach out anytime.",
     "email": "Email",
+    "emailValue": "Open mail app",
+    "form": "Contact form",
+    "formValue": "Send a message",
     "phone": "Phone",
     "telegram": "Telegram",
     "whatsapp": "WhatsApp",
+    "whatsappValue": "Chat on WhatsApp",
     "location": "Location",
     "locationValue": "Baku, Azerbaijan",
     "findMe": "Find me on"
   },
   "footer": {
     "tagline": "Full-stack developer, media buyer, and future Android engineer building products that perform.",
+    "contactForm": "Contact form",
+    "emailCta": "Email me",
     "quickLinks": "Quick Links",
     "contact": "Contact",
     "rights": "All rights reserved."
@@ -217,9 +246,11 @@
     "connectTitle": "Let's Connect",
     "connectText": "I'm always interested in hearing about new projects, collaborations, or opportunities to contribute my skills. Whether you have a question or just want to say hi, I'll get back to you as soon as possible!",
     "email": "Email",
+    "emailValue": "Open mail app",
     "phone": "Phone",
     "telegram": "Telegram",
     "whatsapp": "WhatsApp",
+    "whatsappValue": "Chat on WhatsApp",
     "location": "Location",
     "locationValue": "Baku, Azerbaijan",
     "findMe": "Find me on",
@@ -306,6 +337,11 @@
       "title": "Blog — Full-Stack Development & Google Ads Insights | Farid Ismayilov",
       "description": "Articles on web development, Android, AI tooling, and digital growth from Farid Ismayilov."
     }
+  },
+  "floating": {
+    "groupLabel": "Quick contact",
+    "whatsapp": "Chat on WhatsApp",
+    "call": "Call now"
   },
   "common": {
     "loading": "Loading...",

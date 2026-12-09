@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import TelegramIcon from "./TelegramIcon";
 import WhatsAppIcon from "./WhatsAppIcon";
-import { SOCIAL_LINKS } from "../constants/social";
+import { SOCIAL_LINKS, openEmail } from "../constants/social";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/footer.css";
 
@@ -48,12 +48,7 @@ export default function Footer() {
             <span className="footer__nav-title">{t("footer.contact")}</span>
             <ul className="footer__contact-list">
               <li>
-                <a href="mailto:ismayilovf@outlook.com">ismayilovf@outlook.com</a>
-              </li>
-              <li>
-                <a href={SOCIAL_LINKS.telegram} target="_blank" rel="noopener noreferrer">
-                  {SOCIAL_LINKS.telegramHandle}
-                </a>
+                <Link to="/contact">{t("footer.contactForm")}</Link>
               </li>
               <li>
                 <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer">
@@ -61,7 +56,14 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href={SOCIAL_LINKS.phone}>{SOCIAL_LINKS.phoneDisplay}</a>
+                <a href={SOCIAL_LINKS.telegram} target="_blank" rel="noopener noreferrer">
+                  {SOCIAL_LINKS.telegramHandle}
+                </a>
+              </li>
+              <li>
+                <button type="button" className="footer__text-btn" onClick={openEmail}>
+                  {t("footer.emailCta")}
+                </button>
               </li>
               <li>{t("contact.locationValue")}</li>
             </ul>

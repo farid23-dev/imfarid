@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 import Recaptcha, { isRecaptchaConfigured } from "../components/Recaptcha";
 import TelegramIcon from "../components/TelegramIcon";
 import WhatsAppIcon from "../components/WhatsAppIcon";
-import { SOCIAL_LINKS } from "../constants/social";
+import { SOCIAL_LINKS, openEmail } from "../constants/social";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/contact-page.css";
 
@@ -88,28 +88,13 @@ export default function ContactPage() {
             <p>{t("contactPage.connectText")}</p>
 
             <div className="contact-page__cards">
-              <a href="mailto:ismayilovf@outlook.com" className="contact-page__card">
+              <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="contact-page__card">
                 <div className="contact-page__card-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-                  </svg>
+                  <WhatsAppIcon size={24} />
                 </div>
                 <div className="contact-page__card-text">
-                  <span className="contact-page__card-label">{t("contactPage.email")}</span>
-                  <span className="contact-page__card-value">ismayilovf@outlook.com</span>
-                </div>
-              </a>
-
-              <a href={SOCIAL_LINKS.phone} className="contact-page__card">
-                <div className="contact-page__card-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                  </svg>
-                </div>
-                <div className="contact-page__card-text">
-                  <span className="contact-page__card-label">{t("contactPage.phone")}</span>
-                  <span className="contact-page__card-value">{SOCIAL_LINKS.phoneDisplay}</span>
+                  <span className="contact-page__card-label">{t("contactPage.whatsapp")}</span>
+                  <span className="contact-page__card-value">{t("contactPage.whatsappValue")}</span>
                 </div>
               </a>
 
@@ -123,15 +108,18 @@ export default function ContactPage() {
                 </div>
               </a>
 
-              <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="contact-page__card">
+              <button type="button" className="contact-page__card" onClick={openEmail}>
                 <div className="contact-page__card-icon">
-                  <WhatsAppIcon size={24} />
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                  </svg>
                 </div>
                 <div className="contact-page__card-text">
-                  <span className="contact-page__card-label">{t("contactPage.whatsapp")}</span>
-                  <span className="contact-page__card-value">{SOCIAL_LINKS.phoneDisplay}</span>
+                  <span className="contact-page__card-label">{t("contactPage.email")}</span>
+                  <span className="contact-page__card-value">{t("contactPage.emailValue")}</span>
                 </div>
-              </a>
+              </button>
 
               <div className="contact-page__card">
                 <div className="contact-page__card-icon">

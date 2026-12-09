@@ -5,6 +5,7 @@ import {
   fetchAllProjects,
   fetchMessages,
   fetchAllExperiences,
+  fetchAllEducation,
   fetchLikesSummary,
   fetchComments,
 } from "../../api/admin";
@@ -18,6 +19,7 @@ export default function AdminDashboard() {
     comments: 0,
     unreadComments: 0,
     experiences: 0,
+    education: 0,
     postLikes: 0,
     projectLikes: 0,
     totalLikes: 0,
@@ -28,11 +30,12 @@ export default function AdminDashboard() {
   useEffect(() => {
     const loadData = async () => {
       try {
-        const [posts, projects, messages, experiences, likes, comments] = await Promise.all([
+        const [posts, projects, messages, experiences, education, likes, comments] = await Promise.all([
           fetchAllPosts().catch(() => []),
           fetchAllProjects().catch(() => []),
           fetchMessages().catch(() => []),
           fetchAllExperiences().catch(() => []),
+          fetchAllEducation().catch(() => []),
           fetchLikesSummary().catch(() => ({ totals: { posts: 0, projects: 0, all: 0 } })),
           fetchComments().catch(() => []),
         ]);
@@ -45,6 +48,7 @@ export default function AdminDashboard() {
           comments: comments.length,
           unreadComments: comments.filter((c) => !c.read).length,
           experiences: experiences.length,
+          education: education.length,
           postLikes: likes?.totals?.posts || 0,
           projectLikes: likes?.totals?.projects || 0,
           totalLikes: likes?.totals?.all || 0,
@@ -116,6 +120,20 @@ export default function AdminDashboard() {
             <span className="admin-stat__label">Experiences</span>
           </div>
           <Link to="/admin/experiences" className="admin-stat__link">Manage →</Link>
+        </div>
+
+        <div className="admin-stat">
+          <div className="admin-stat__icon admin-stat__icon--experiences">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" />
+            </svg>
+          </div>
+          <div className="admin-stat__info">
+            <span className="admin-stat__value">{stats.education}</span>
+            <span className="admin-stat__label">Education</span>
+          </div>
+          <Link to="/admin/education" className="admin-stat__link">Manage →</Link>
         </div>
 
         <div className="admin-stat">

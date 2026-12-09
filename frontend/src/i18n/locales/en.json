@@ -52,6 +52,13 @@
     "showLess": "Show Less",
     "loadMore": "Load More ({{count}})"
   },
+  "education": {
+    "label": "Background",
+    "title": "Education",
+    "subtitle": "Formal study that shaped how I build products and run performance systems.",
+    "loading": "Loading education...",
+    "empty": "Education entries will appear here soon."
+  },
   "skills": {
     "label": "What I Work With",
     "title": "Skills & Technologies",

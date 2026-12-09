@@ -23,6 +23,7 @@ const AdminProjects = lazy(() => import("./pages/admin/AdminProjects"));
 const AdminMessages = lazy(() => import("./pages/admin/AdminMessages"));
 const AdminComments = lazy(() => import("./pages/admin/AdminComments"));
 const AdminExperiences = lazy(() => import("./pages/admin/AdminExperiences"));
+const AdminEducation = lazy(() => import("./pages/admin/AdminEducation"));
 const AdminAnalytics = lazy(() => import("./pages/admin/AdminAnalytics"));
 
 function AdminFallback() {
@@ -71,6 +72,7 @@ export default function App() {
             <Route path="messages" element={<AdminMessages />} />
             <Route path="comments" element={<AdminComments />} />
             <Route path="experiences" element={<AdminExperiences />} />
+            <Route path="education" element={<AdminEducation />} />
             <Route path="analytics" element={<AdminAnalytics />} />
           </Route>
 

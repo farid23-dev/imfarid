@@ -52,6 +52,13 @@
     "showLess": "Daha az göstər",
     "loadMore": "Daha çox yüklə ({{count}})"
   },
+  "education": {
+    "label": "Fon",
+    "title": "Təhsil",
+    "subtitle": "Məhsul qurmaq və performans sistemləri idarə etmək yanaşmamı formalaşdıran təhsil.",
+    "loading": "Təhsil yüklənir...",
+    "empty": "Təhsil qeydləri tezliklə burada görünəcək."
+  },
   "skills": {
     "label": "İşlədiyim sahələr",
     "title": "Bacarıqlar və texnologiyalar",

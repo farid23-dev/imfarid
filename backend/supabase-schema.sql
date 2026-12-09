@@ -122,6 +122,32 @@ ALTER TABLE experiences ADD COLUMN IF NOT EXISTS start_date_az TEXT;
 ALTER TABLE experiences ADD COLUMN IF NOT EXISTS end_date_az TEXT;
 ALTER TABLE experiences ADD COLUMN IF NOT EXISTS description_az TEXT[];
 
+-- Education table
+CREATE TABLE IF NOT EXISTS education (
+  id SERIAL PRIMARY KEY,
+  school TEXT NOT NULL,
+  school_az TEXT,
+  degree TEXT NOT NULL,
+  degree_az TEXT,
+  field TEXT,
+  field_az TEXT,
+  location TEXT,
+  location_az TEXT,
+  start_date TEXT NOT NULL,
+  start_date_az TEXT,
+  end_date TEXT NOT NULL,
+  end_date_az TEXT,
+  description TEXT[] DEFAULT '{}',
+  description_az TEXT[] DEFAULT '{}',
+  sort_order INTEGER DEFAULT 0,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+ALTER TABLE education ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Public read education" ON education;
+CREATE POLICY "Public read education" ON education FOR SELECT USING (true);
+
 -- Blog comments (durable; used instead of local JSON when Supabase is configured)
 CREATE TABLE IF NOT EXISTS blog_comments (
   id BIGSERIAL PRIMARY KEY,

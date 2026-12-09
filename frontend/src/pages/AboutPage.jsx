@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import Education from "../components/Education";
 import Footer from "../components/Footer";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/about-page.css";
@@ -96,6 +97,8 @@ export default function AboutPage() {
           </Link>
         </div>
       </section>
+
+      <Education variant="about" />
 
       <section className="about-page__skills">
         <div className="about-page__skills-inner">

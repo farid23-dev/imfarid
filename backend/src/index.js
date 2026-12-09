@@ -5,6 +5,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import authRouter from "./routes/auth.js";
 import experiencesRouter from "./routes/experiences.js";
+import educationRouter from "./routes/education.js";
 import projectsRouter from "./routes/projects.js";
 import postsRouter from "./routes/posts.js";
 import contactRouter from "./routes/contact.js";
@@ -31,6 +32,7 @@ app.use("/uploads", express.static(path.join(__dirname, "../uploads")));
 // Routes
 app.use("/api/auth", authRouter);
 app.use("/api/experiences", experiencesRouter);
+app.use("/api/education", educationRouter);
 app.use("/api/projects", projectsRouter);
 app.use("/api/posts", postsRouter);
 app.use("/api/contact", contactRouter);

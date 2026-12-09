@@ -14,6 +14,7 @@ const STATIC_PATHS = [
   { path: "/projects", priority: "0.8" },
   { path: "/contact", priority: "0.9" },
   { path: "/blog", priority: "0.9" },
+  { path: "/cv", priority: "0.8" },
 ];
 
 const xmlEscape = (value = "") =>

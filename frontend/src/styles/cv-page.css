@@ -1,0 +1,222 @@
+.cv-page {
+  padding-top: var(--nav-h);
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.cv-page__hero {
+  padding: 4rem 1.25rem 2.5rem;
+  text-align: center;
+  background: linear-gradient(180deg, var(--bg) 0%, rgba(10, 15, 25, 1) 100%);
+  position: relative;
+}
+
+.cv-page__hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(46, 242, 200, 0.3), transparent);
+}
+
+.cv-page__hero-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.cv-page.is-visible .cv-page__hero-inner {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cv-page__label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1rem;
+}
+
+.cv-page__title {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.cv-page__subtitle {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.cv-page__content {
+  padding: 2.5rem 1.25rem 4rem;
+  background: rgba(10, 15, 25, 1);
+}
+
+.cv-page__content-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease 0.12s, transform 0.7s ease 0.12s;
+}
+
+.cv-page.is-visible .cv-page__content-inner {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cv-page__cards {
+  display: grid;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 700px) {
+  .cv-page__cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.cv-page__card {
+  text-align: left;
+  padding: 1.15rem 1.25rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  color: inherit;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.cv-page__card:hover {
+  border-color: rgba(46, 242, 200, 0.28);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.cv-page__card.is-active {
+  border-color: rgba(46, 242, 200, 0.45);
+  background: rgba(46, 242, 200, 0.08);
+}
+
+.cv-page__card-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.cv-page__card-desc {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.cv-page__viewer {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+}
+
+.cv-page__viewer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cv-page__viewer-bar h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.cv-page__viewer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.cv-page__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.6rem;
+  padding: 0.55rem 1rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.cv-page__btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.cv-page__btn--ghost {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: transparent;
+  color: var(--fg);
+}
+
+.cv-page__btn--ghost:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.cv-page__btn--primary {
+  border: 1px solid transparent;
+  background: var(--cyan);
+  color: #041018;
+}
+
+.cv-page__btn--primary:hover:not(:disabled) {
+  background: #5ff7d8;
+}
+
+.cv-page__hint {
+  margin: 0;
+  padding: 0.75rem 1.15rem 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.cv-page__frame-wrap {
+  background: #e8edf5;
+  min-height: 70vh;
+}
+
+.cv-page__frame {
+  display: block;
+  width: 100%;
+  min-height: 75vh;
+  height: 820px;
+  border: 0;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .cv-page__frame {
+    height: 70vh;
+    min-height: 520px;
+  }
+}

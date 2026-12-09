@@ -7,6 +7,7 @@
     "projects": "Projects",
     "contact": "Contact",
     "blog": "Blog",
+    "checkCv": "Check CV",
     "toggleMenu": "Toggle menu",
     "primary": "Primary"
   },
@@ -24,7 +25,6 @@
     "eyebrow": "Full-stack Developer & Media Buyer",
     "tagline": "I build modern web products, run Google Ads campaigns that convert, and shape the future as an Android developer.",
     "viewProjects": "View Projects",
-    "downloadResume": "Download Resume",
     "scroll": "Scroll"
   },
   "about": {
@@ -174,8 +174,21 @@
     "skillsTitle": "Skills Overview",
     "ctaTitle": "How can I help?",
     "ctaText": "Pick the path that matches your goal — paid growth & measurement, or product engineering.",
-    "getInTouch": "Get in Touch",
-    "downloadResume": "Download Resume"
+    "getInTouch": "Get in Touch"
+  },
+  "cvPage": {
+    "label": "Resume",
+    "title": "Check my CV",
+    "subtitle": "Two focused versions — pick the one that matches the role, preview it here, then download as PDF.",
+    "itTitle": "IT & Full-Stack CV",
+    "itDesc": "IT specialist and full-stack web developer profile — hosting, tracking, React/Next.js, and operations.",
+    "androidTitle": "Android Developer CV",
+    "androidDesc": "Android-first profile — Kotlin, MVVM, Room, Retrofit — with full-stack web experience as support.",
+    "openFull": "Open full page",
+    "downloadPdf": "Download PDF",
+    "preparing": "Preparing…",
+    "printHint": "In the print dialog, choose “Save as PDF” to download the file.",
+    "downloadError": "Could not open the print dialog. Try “Open full page”, then print from there."
   },
   "servicesPage": {
     "label": "What I Do",
@@ -366,6 +379,10 @@
     "tools": {
       "title": "Free Ads Tools — ROAS Calculator & GTM Checklist | Farid Ismayilov",
       "description": "Interactive ROAS / break-even CPA calculator and an 8-point GTM conversion tracking readiness checklist."
+    },
+    "cv": {
+      "title": "CV / Resume — Farid Ismayilov | IT & Android",
+      "description": "Preview and download Farid Ismayilov’s IT/full-stack and Android developer CV versions as PDF."
     }
   },
   "toolsPage": {

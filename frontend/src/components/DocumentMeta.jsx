@@ -11,6 +11,7 @@ const ROUTE_KEYS = {
   "/projects": "projects",
   "/contact": "contact",
   "/blog": "blog",
+  "/cv": "cv",
 };
 
 const ROUTE_OG_IMAGE = {

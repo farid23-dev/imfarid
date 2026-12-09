@@ -13,6 +13,7 @@ import ProjectsPage from "./pages/ProjectsPage";
 import ContactPage from "./pages/ContactPage";
 import BlogPage from "./pages/BlogPage";
 import BlogPostPage from "./pages/BlogPostPage";
+import CvPage from "./pages/CvPage";
 import NotFoundPage from "./pages/NotFoundPage";
 
 const AdminLogin = lazy(() => import("./pages/admin/AdminLogin"));
@@ -48,6 +49,7 @@ export default function App() {
             <Route path="blog/:slug" element={<BlogPostPage />} />
             <Route path="services" element={<ServicesPage />} />
             <Route path="tools" element={<ToolsPage />} />
+            <Route path="cv" element={<CvPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
 

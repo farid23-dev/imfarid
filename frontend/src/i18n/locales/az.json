@@ -7,6 +7,7 @@
     "projects": "Layihələr",
     "contact": "Əlaqə",
     "blog": "Bloq",
+    "checkCv": "CV-yə bax",
     "toggleMenu": "Menyunu aç/bağla",
     "primary": "Əsas naviqasiya"
   },
@@ -24,7 +25,6 @@
     "eyebrow": "Full-stack Developer və Media Buyer",
     "tagline": "Müasir veb məhsullar qururam, nəticə verən Google Ads kampaniyaları idarə edirəm və Android developer kimi gələcəyə hazırlaşıram.",
     "viewProjects": "Layihələrə bax",
-    "downloadResume": "CV yüklə",
     "scroll": "Aşağı sürüşdür"
   },
   "about": {
@@ -174,8 +174,21 @@
     "skillsTitle": "Bacarıqlara ümumi baxış",
     "ctaTitle": "Necə kömək edə bilərəm?",
     "ctaText": "Məqsədinizə uyğun yolu seçin — pullu böyümə və ölçmə, yaxud məhsul mühəndisliyi.",
-    "getInTouch": "Əlaqə saxla",
-    "downloadResume": "CV yüklə"
+    "getInTouch": "Əlaqə saxla"
+  },
+  "cvPage": {
+    "label": "CV",
+    "title": "CV-lərimə bax",
+    "subtitle": "İki fokuslanmış versiya — rola uyğun olanı seçin, burada baxın və PDF kimi yükləyin.",
+    "itTitle": "IT və Full-Stack CV",
+    "itDesc": "IT mütəxəssisi və full-stack veb developer profili — hostinq, izləmə, React/Next.js və əməliyyatlar.",
+    "androidTitle": "Android Developer CV",
+    "androidDesc": "Android-odaklı profil — Kotlin, MVVM, Room, Retrofit — full-stack veb təcrübəsi ilə.",
+    "openFull": "Tam səhifəni aç",
+    "downloadPdf": "PDF yüklə",
+    "preparing": "Hazırlanır…",
+    "printHint": "Çap pəncərəsində “Save as PDF” / “PDF kimi saxla” seçin.",
+    "downloadError": "Çap pəncərəsi açıla bilmədi. “Tam səhifəni aç” ilə açın və oradan çap edin."
   },
   "servicesPage": {
     "label": "Nə edirəm",
@@ -366,6 +379,10 @@
     "tools": {
       "title": "Pulsuz Ads Alətləri — ROAS Kalkulyator və GTM Checklist | Farid İsmayılov",
       "description": "Interaktiv ROAS / break-even CPA kalkulyatoru və 8 məqamlıq GTM konversiya izləmə hazırlıq checklisti."
+    },
+    "cv": {
+      "title": "CV — Farid İsmayılov | IT və Android",
+      "description": "Farid İsmayılovun IT/full-stack və Android developer CV versiyalarına baxın və PDF kimi yükləyin."
     }
   },
   "toolsPage": {

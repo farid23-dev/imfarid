@@ -78,6 +78,13 @@ export default function Navbar() {
         </nav>
 
         <div className="navbar__actions">
+          <Link
+            to="/cv"
+            className="navbar__cv-btn"
+            onClick={() => setOpen(false)}
+          >
+            {t("nav.checkCv")}
+          </Link>
           <div className="navbar__lang">
             <button
               type="button"

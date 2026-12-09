@@ -31,30 +31,19 @@ export default function Navbar() {
     };
   }, [open]);
 
+  useEffect(() => {
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
+
   const changeLang = (next) => {
     startTransition(() => {
       setLang(next);
     });
   };
-
-  const langSwitcher = (
-    <div className="navbar__lang">
-      <button
-        type="button"
-        className={`navbar__lang-btn${lang === "en" ? " is-active" : ""}`}
-        onClick={() => changeLang("en")}
-      >
-        {t("lang.en")}
-      </button>
-      <button
-        type="button"
-        className={`navbar__lang-btn${lang === "az" ? " is-active" : ""}`}
-        onClick={() => changeLang("az")}
-      >
-        {t("lang.az")}
-      </button>
-    </div>
-  );
 
   return (
     <header className={`navbar${scrolled ? " is-scrolled" : ""}${open ? " menu-open" : ""}`}>
@@ -63,7 +52,12 @@ export default function Navbar() {
           Farid<span>.</span>
         </Link>
 
-        <nav>
+        {/* Single responsive nav — one link set for desktop + mobile (no duplicate crawl markup). */}
+        <nav
+          id="primary-navigation"
+          className={`navbar__nav${open ? " is-open" : ""}`}
+          aria-label={t("nav.primary")}
+        >
           <ul className="navbar__links">
             {links.map((link) => (
               <li key={link.to}>
@@ -73,6 +67,7 @@ export default function Navbar() {
                   className={({ isActive }) =>
                     `navbar__link${isActive ? " is-active" : ""}`
                   }
+                  onClick={() => setOpen(false)}
                 >
                   {t(`nav.${link.key}`)}
                 </NavLink>
@@ -82,41 +77,34 @@ export default function Navbar() {
         </nav>
 
         <div className="navbar__actions">
-          {langSwitcher}
+          <div className="navbar__lang">
+            <button
+              type="button"
+              className={`navbar__lang-btn${lang === "en" ? " is-active" : ""}`}
+              onClick={() => changeLang("en")}
+            >
+              {t("lang.en")}
+            </button>
+            <button
+              type="button"
+              className={`navbar__lang-btn${lang === "az" ? " is-active" : ""}`}
+              onClick={() => changeLang("az")}
+            >
+              {t("lang.az")}
+            </button>
+          </div>
           <button
             type="button"
             className={`navbar__toggle${open ? " is-open" : ""}`}
             onClick={() => setOpen((v) => !v)}
             aria-label={t("nav.toggleMenu")}
             aria-expanded={open}
+            aria-controls="primary-navigation"
           >
             <span className="navbar__toggle-line" />
             <span className="navbar__toggle-line" />
           </button>
         </div>
-      </div>
-
-      <div
-        className={`navbar__mobile${open ? " is-open" : ""}`}
-        aria-hidden={!open}
-      >
-        <ul className="navbar__mobile-links">
-          {links.map((link) => (
-            <li key={link.to}>
-              <NavLink
-                to={link.to}
-                end={link.to === "/"}
-                className={({ isActive }) =>
-                  `navbar__mobile-link${isActive ? " is-active" : ""}`
-                }
-                tabIndex={open ? 0 : -1}
-                onClick={() => setOpen(false)}
-              >
-                {t(`nav.${link.key}`)}
-              </NavLink>
-            </li>
-          ))}
-        </ul>
       </div>
     </header>
   );

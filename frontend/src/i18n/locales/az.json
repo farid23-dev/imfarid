@@ -6,7 +6,8 @@
     "projects": "Layihələr",
     "contact": "Əlaqə",
     "blog": "Bloq",
-    "toggleMenu": "Menyunu aç/bağla"
+    "toggleMenu": "Menyunu aç/bağla",
+    "primary": "Əsas naviqasiya"
   },
   "hero": {
     "eyebrow": "Full-stack Developer və Media Buyer",
@@ -277,33 +278,33 @@
     "notConfigured": "CAPTCHA hələ konfiqurasiya olunmayıb. Davam etmək üçün reCAPTCHA açarlarını əlavə edin."
   },
   "seo": {
-    "defaultDescription": "Farid — Full-stack veb developer, Google Ads mediabuyer və gələcək Android developer.",
-    "adminTitle": "Admin — imfarid.com",
-    "blogPostFallbackTitle": "Bloq — Farid | imfarid.com",
-    "blogPostTitle": "{{title}} — Bloq | imfarid.com",
+    "defaultDescription": "Farid İsmayılov — Bakıda yaşayan full-stack veb developer və Google Ads mütəxəssisi. Müasir saytlar, performans kampaniyaları və Android.",
+    "adminTitle": "Admin — Farid İsmayılov | imfarid.com",
+    "blogPostFallbackTitle": "Bloq — Farid İsmayılov | Full-Stack Developer və Google Ads Mütəxəssisi",
+    "blogPostTitle": "{{title}} — Farid İsmayılov | imfarid.com",
     "home": {
-      "title": "Farid — Full-stack Developer | imfarid.com",
+      "title": "Farid İsmayılov — Full-Stack Developer və Google Ads Mütəxəssisi",
       "description": "Bakıda yaşayan full-stack veb developer və Google Ads media buyer. Müasir saytlar, performans kampaniyaları və Android."
     },
     "about": {
-      "title": "Haqqımda — Farid | imfarid.com",
+      "title": "Farid İsmayılov Haqqında — Full-Stack Developer və Google Ads Mütəxəssisi",
       "description": "Farid İsmayılov haqqında — full-stack developer, media buyer və qurucu, Bakı, Azərbaycan."
     },
     "services": {
-      "title": "Xidmətlər — Farid | imfarid.com",
-      "description": "Fariddən veb development, Google Ads, Android və IT əməliyyatları xidmətləri."
+      "title": "Xidmətlər — Full-Stack Development və Google Ads | Farid İsmayılov",
+      "description": "Farid İsmayılovdan veb development, Google Ads, Android və IT əməliyyatları xidmətləri."
     },
     "projects": {
-      "title": "Layihələr — Farid | imfarid.com",
-      "description": "Faridin seçilmiş freelance və ictimai layihələri — saytlar və tətbiqlər."
+      "title": "Layihələr — Farid İsmayılovun Sayt və Tətbiqləri",
+      "description": "Farid İsmayılovun seçilmiş freelance və ictimai layihələri — saytlar, tətbiqlər və rəqəmsal məhsullar."
     },
     "contact": {
-      "title": "Əlaqə — Farid | imfarid.com",
-      "description": "Veb, reklam və ya əməkdaşlıq üçün Faridlə əlaqə saxlayın."
+      "title": "Farid İsmayılovla Əlaqə — Full-Stack Developer və Google Ads Mütəxəssisi",
+      "description": "Veb development, Google Ads və ya əməkdaşlıq üçün Farid İsmayılovla əlaqə saxlayın."
     },
     "blog": {
-      "title": "Bloq — Farid | imfarid.com",
-      "description": "Faridin maraqları, hobbi və gündəlik həyat qeydləri."
+      "title": "Bloq — Full-Stack Development və Google Ads | Farid İsmayılov",
+      "description": "Farid İsmayılovdan veb development, Android, AI alətləri və rəqəmsal böyümə haqqında yazılar."
     }
   },
   "common": {

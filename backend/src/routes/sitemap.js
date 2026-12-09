@@ -7,12 +7,12 @@ const router = express.Router();
 const SITE_URL = (process.env.SITE_URL || "https://imfarid.com").replace(/\/$/, "");
 
 const STATIC_PATHS = [
-  "/",
-  "/about",
-  "/services",
-  "/projects",
-  "/contact",
-  "/blog",
+  { path: "/", priority: "1.0" },
+  { path: "/about", priority: "0.8" },
+  { path: "/services", priority: "0.8" },
+  { path: "/projects", priority: "0.8" },
+  { path: "/contact", priority: "0.9" },
+  { path: "/blog", priority: "0.9" },
 ];
 
 const xmlEscape = (value = "") =>
@@ -56,9 +56,20 @@ const collectSlugs = async () => {
 
 const buildSitemap = async () => {
   const { posts } = await collectSlugs();
+  const today = new Date().toISOString();
+  const latestPostDate = posts.reduce((latest, post) => {
+    const stamp = post.updated_at || post.created_at;
+    if (!stamp) return latest;
+    return !latest || new Date(stamp) > new Date(latest) ? stamp : latest;
+  }, null);
+
   const entries = [
-    ...STATIC_PATHS.map((path, index) =>
-      urlEntry(`${SITE_URL}${path}`, null, index === 0 ? "1.0" : "0.8")
+    ...STATIC_PATHS.map(({ path, priority }) =>
+      urlEntry(
+        `${SITE_URL}${path}`,
+        path === "/blog" ? latestPostDate || today : today,
+        priority
+      )
     ),
     ...posts
       .filter((p) => p.slug)

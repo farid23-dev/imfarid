@@ -6,7 +6,8 @@
     "projects": "Projects",
     "contact": "Contact",
     "blog": "Blog",
-    "toggleMenu": "Toggle menu"
+    "toggleMenu": "Toggle menu",
+    "primary": "Primary"
   },
   "hero": {
     "eyebrow": "Full-stack Developer & Media Buyer",
@@ -277,33 +278,33 @@
     "notConfigured": "CAPTCHA is not configured yet. Add your reCAPTCHA keys to continue."
   },
   "seo": {
-    "defaultDescription": "Farid — Full-stack web developer, Google Ads mediabuyer, and future Android developer.",
-    "adminTitle": "Admin — imfarid.com",
-    "blogPostFallbackTitle": "Blog — Farid | imfarid.com",
-    "blogPostTitle": "{{title}} — Blog | imfarid.com",
+    "defaultDescription": "Farid Ismayilov — full-stack web developer and Google Ads specialist based in Baku. Modern websites, performance campaigns, and Android in progress.",
+    "adminTitle": "Admin — Farid Ismayilov | imfarid.com",
+    "blogPostFallbackTitle": "Blog — Farid Ismayilov | Full-Stack Developer & Google Ads Specialist",
+    "blogPostTitle": "{{title}} — Farid Ismayilov | imfarid.com",
     "home": {
-      "title": "Farid — Full-stack Developer | imfarid.com",
+      "title": "Farid Ismayilov — Full-Stack Developer & Google Ads Specialist",
       "description": "Full-stack web developer and Google Ads media buyer based in Baku. Modern websites, performance campaigns, and Android in progress."
     },
     "about": {
-      "title": "About — Farid | imfarid.com",
+      "title": "About Farid Ismayilov — Full-Stack Developer & Google Ads Specialist",
       "description": "Learn about Farid Ismayilov — full-stack developer, media buyer, and builder based in Baku, Azerbaijan."
     },
     "services": {
-      "title": "Services — Farid | imfarid.com",
-      "description": "Web development, Google Ads, Android, and IT operations services from Farid."
+      "title": "Services — Full-Stack Development & Google Ads | Farid Ismayilov",
+      "description": "Web development, Google Ads, Android, and IT operations services from Farid Ismayilov."
     },
     "projects": {
-      "title": "Projects — Farid | imfarid.com",
-      "description": "Selected freelance and public projects by Farid — websites and apps."
+      "title": "Projects — Websites & Apps by Farid Ismayilov",
+      "description": "Selected freelance and public projects by Farid Ismayilov — websites, apps, and digital products."
     },
     "contact": {
-      "title": "Contact — Farid | imfarid.com",
-      "description": "Get in touch with Farid for web, ads, or collaboration."
+      "title": "Contact Farid Ismayilov — Full-Stack Developer & Google Ads Specialist",
+      "description": "Get in touch with Farid Ismayilov for web development, Google Ads, or collaboration."
     },
     "blog": {
-      "title": "Blog — Farid | imfarid.com",
-      "description": "Notes on interests, hobbies, and daily life from Farid."
+      "title": "Blog — Full-Stack Development & Google Ads Insights | Farid Ismayilov",
+      "description": "Articles on web development, Android, AI tooling, and digital growth from Farid Ismayilov."
     }
   },
   "common": {

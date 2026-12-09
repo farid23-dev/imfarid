@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../i18n/LanguageContext";
-import { applyPageMeta } from "../utils/seo";
+import { applyPageMeta, OG_IMAGES, canonicalPath } from "../utils/seo";
 
 const ROUTE_KEYS = {
   "/": "home",
@@ -12,40 +12,50 @@ const ROUTE_KEYS = {
   "/blog": "blog",
 };
 
+const ROUTE_OG_IMAGE = {
+  "/": OG_IMAGES.home,
+  "/services": OG_IMAGES.services,
+  "/projects": OG_IMAGES.projects,
+};
+
 /**
- * Sets per-route document title / meta. Does not change page layout.
+ * Sets per-route document title / meta / JSON-LD. Does not change page layout.
  */
 export default function DocumentMeta() {
   const { pathname } = useLocation();
   const { t } = useLanguage();
 
   useEffect(() => {
-    if (pathname.startsWith("/admin")) {
+    const path = canonicalPath(pathname);
+
+    if (path.startsWith("/admin")) {
       applyPageMeta({
         title: t("seo.adminTitle"),
         description: t("seo.defaultDescription"),
-        path: pathname,
+        path,
         noindex: true,
       });
       return;
     }
 
     // Blog posts set their own meta when content loads
-    if (pathname.startsWith("/blog/") && pathname !== "/blog/") {
+    if (path.startsWith("/blog/") && path !== "/blog") {
       applyPageMeta({
         title: t("seo.blogPostFallbackTitle"),
         description: t("seo.blog.description"),
-        path: pathname,
+        path,
         type: "article",
+        image: OG_IMAGES.default,
       });
       return;
     }
 
-    const key = ROUTE_KEYS[pathname] || "home";
+    const key = ROUTE_KEYS[path] || "home";
     applyPageMeta({
       title: t(`seo.${key}.title`),
       description: t(`seo.${key}.description`),
-      path: pathname,
+      path,
+      image: ROUTE_OG_IMAGE[path] || OG_IMAGES.default,
     });
   }, [pathname, t]);
 

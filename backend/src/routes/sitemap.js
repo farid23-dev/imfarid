@@ -10,6 +10,7 @@ const STATIC_PATHS = [
   { path: "/", priority: "1.0" },
   { path: "/about", priority: "0.8" },
   { path: "/services", priority: "0.8" },
+  { path: "/tools", priority: "0.85" },
   { path: "/projects", priority: "0.8" },
   { path: "/contact", priority: "0.9" },
   { path: "/blog", priority: "0.9" },

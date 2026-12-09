@@ -3,6 +3,7 @@
     "home": "Ana səhifə",
     "about": "Haqqımda",
     "services": "Xidmətlər",
+    "tools": "Alətlər",
     "projects": "Layihələr",
     "contact": "Əlaqə",
     "blog": "Bloq",
@@ -91,6 +92,7 @@
     "title": "Mühəndislik + Media Buying",
     "subtitle": "Məhsul hazırlığını pullu trafiklə birləşdirirəm — izləmə, landing page-lər və kampaniya əməliyyatları bir yerdə.",
     "cta": "Pulsuz Tracking & Ads Audit sifariş et",
+    "tryTools": "Pulsuz ads alətlərini sına",
     "items": {
       "tracking": {
         "metric": "GTM + CAPI",
@@ -346,6 +348,98 @@
     "blog": {
       "title": "Bloq — Full-Stack Development və Google Ads | Farid İsmayılov",
       "description": "Farid İsmayılovdan veb development, Android, AI alətləri və rəqəmsal böyümə haqqında yazılar."
+    },
+    "tools": {
+      "title": "Pulsuz Ads Alətləri — ROAS Kalkulyator və GTM Checklist | Farid İsmayılov",
+      "description": "Interaktiv ROAS / break-even CPA kalkulyatoru və 8 məqamlıq GTM konversiya izləmə hazırlıq checklisti."
+    }
+  },
+  "toolsPage": {
+    "label": "Pulsuz alətlər",
+    "title": "Ads hesablaması və izləmə yoxlaması",
+    "subtitle": "Founderlərlə istifadə etdiyim iki yüngül alət — break-even CPA/ROAS hesablayın, sonra GTM hazırlığını qiymətləndirin.",
+    "tabsLabel": "Alət seçin"
+  },
+  "tools": {
+    "tabs": {
+      "roas": "ROAS və Break-Even CPA",
+      "gtm": "GTM hazırlıq checklisti"
+    },
+    "roas": {
+      "title": "ROAS və Break-Even CPA kalkulyatoru",
+      "text": "Vahid iqtisadiyyatınızı daxil edin — reklamlar mənfəətə keçməzdən əvvəl lazım olan CPA və ROAS-ı görün, sonra canlı kampaniya rəqəmləri ilə müqayisə edin.",
+      "aov": "Orta sifariş / lead dəyəri",
+      "aovHint": "Alış başına gəlir və ya keyfiyyətli lead-in dəyəri.",
+      "margin": "Ümumi marja",
+      "marginHint": "COGS-dan sonra contribution marja (reklam xərci daxil deyil).",
+      "spend": "Reklam xərci (istəyə bağlı)",
+      "spendHint": "Qiymətləndirmək istədiyiniz dövrün xərci (həftə/ay).",
+      "revenue": "Attributed gəlir (istəyə bağlı)",
+      "revenueHint": "Həmin xərcdən gələn gəlir (və ya lead dəyəri × konversiya).",
+      "breakEvenCpa": "Break-even CPA",
+      "breakEvenCpaNote": "Mənfəət sıfıra düşməzdən əvvəl konversiya üçün ödəyə biləcəyiniz maksimum.",
+      "breakEvenRoas": "Break-even ROAS",
+      "breakEvenRoasNote": "Marjanı örtmək üçün minimum ROAS.",
+      "currentRoas": "Cari ROAS",
+      "currentRoasNote": "Break-even ilə müqayisə üçün xərc + gəlir əlavə edin.",
+      "aboveBreakEven": "Break-even-dən yuxarı — ehtiyatla miqyaslamaq olar.",
+      "belowBreakEven": "Break-even-dən aşağı — əvvəl izləmə, offer və ya bid-ləri düzəldin.",
+      "profit": "Ads-dan sonra təxmini contribution",
+      "profitNote": "Attributed gəlir × marja − reklam xərci.",
+      "ctaText": "Bu rəqəmləri Google Ads hesabınızla birlikdə yoxlamaq istəyirsiniz?"
+    },
+    "gtm": {
+      "title": "GTM / Konversiya izləmə hazırlığı",
+      "text": "Google Ads-i böyütməzdən əvvəl baxdığım səkkiz təməli yoxlayın. Balınız düzəlişdən, yoxsa böyümədən başlamağı göstərir.",
+      "items": {
+        "container": {
+          "label": "GTM konteyneri bütün əsas şablonlarda",
+          "desc": "Ana səhifə, məhsul/lead, checkout və təşəkkür səhifələrində base kod yüklənir."
+        },
+        "ga4": {
+          "label": "GA4 Configuration tag aktivdir",
+          "desc": "Sabit measurement ID ilə etibarlı GA4 config işləyir."
+        },
+        "conversions": {
+          "label": "Əsas konversiya hadisələri təyin olunub",
+          "desc": "Purchase, lead və ya signup hadisələri optimallaşdırdığınız nəticəyə uyğundur."
+        },
+        "enhanced": {
+          "label": "Enhanced conversions / user data (mümkün olduqda)",
+          "desc": "Hash-lənmiş first-party data Ads və GA4 match keyfiyyətini artırır."
+        },
+        "server": {
+          "label": "Kritik hadisələr üçün server-side və ya CAPI",
+          "desc": "Yalnız brauzer tag-ləri zəifdir — əsas konversiyaların server ehtiyatı var."
+        },
+        "consent": {
+          "label": "Consent Mode (və ya ekvivalent) qurulub",
+          "desc": "Tag-lər razılıq vəziyyətinə hörmət edir, siqnalı tam kəsmədən."
+        },
+        "adsTags": {
+          "label": "Google Ads conversion linker + conversion tag-lər",
+          "desc": "Click ID-lər saxlanılır və konversiyalar düzgün value/currency ilə bir dəfə atılır."
+        },
+        "qa": {
+          "label": "Son 30 gündə Preview / Tag Assistant QA",
+          "desc": "Spend böyütməzdən əvvəl event adları, value və duplicate fire yoxlanılıb."
+        }
+      },
+      "bands": {
+        "strong": {
+          "title": "İzləmə möhkəm görünür",
+          "text": "Optimallaşdırma və kreativ/bid testləri haqqında danışmağa hazırsınız — təcili plumbing yox."
+        },
+        "mixed": {
+          "title": "Siqnal var, amma boşluqlar qalır",
+          "text": "Kampaniyalar işləyə bilər, lakin çatışmayan hissələr düzələnə qədər ROAS qərarları səs-küylü ola bilər."
+        },
+        "weak": {
+          "title": "Miqyaslamadan əvvəl ölçməni düzəldin",
+          "text": "İndi daha çox xərcləmək natamam data üzərində optimallaşdırma riski yaradır. Tracking audit ilə başlayın."
+        }
+      },
+      "ctaText": "Bu balı mənimlə paylaşın — stack-iniz üçün ən sürətli izləmə düzəlişlərini xəritələyəcəyəm."
     }
   },
   "errors": {

@@ -9,6 +9,7 @@ const links = [
   { to: "/", key: "home" },
   { to: "/about", key: "about" },
   { to: "/services", key: "services" },
+  { to: "/tools", key: "tools" },
   { to: "/projects", key: "projects" },
   { to: "/contact", key: "contact" },
   { to: "/blog", key: "blog" },

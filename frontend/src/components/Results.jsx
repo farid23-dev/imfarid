@@ -52,11 +52,11 @@ export default function Results() {
         </div>
 
         <div className="results__cta">
-          <Link to="/contact?intent=ads" className="results__cta-btn">
-            {t("cta.ads")}
+          <Link to="/tools" className="results__cta-btn">
+            {t("results.tryTools")}
           </Link>
-          <Link to="/contact?intent=build" className="results__cta-btn results__cta-btn--secondary">
-            {t("cta.build")}
+          <Link to="/contact?intent=ads" className="results__cta-btn results__cta-btn--secondary">
+            {t("cta.ads")}
           </Link>
         </div>
       </div>

@@ -8,6 +8,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import Home from "./pages/Home";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
+import ToolsPage from "./pages/ToolsPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import ContactPage from "./pages/ContactPage";
 import BlogPage from "./pages/BlogPage";
@@ -44,6 +45,7 @@ export default function App() {
             <Route path="blog" element={<BlogPage />} />
             <Route path="blog/:slug" element={<BlogPostPage />} />
             <Route path="services" element={<ServicesPage />} />
+            <Route path="tools" element={<ToolsPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
 

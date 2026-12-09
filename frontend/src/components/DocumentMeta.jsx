@@ -7,6 +7,7 @@ const ROUTE_KEYS = {
   "/": "home",
   "/about": "about",
   "/services": "services",
+  "/tools": "tools",
   "/projects": "projects",
   "/contact": "contact",
   "/blog": "blog",

@@ -3,6 +3,7 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
+    "tools": "Tools",
     "projects": "Projects",
     "contact": "Contact",
     "blog": "Blog",
@@ -91,6 +92,7 @@
     "title": "Engineering + Media Buying",
     "subtitle": "I connect product builds with paid acquisition — tracking, landing pages, and campaign ops under one owner.",
     "cta": "Book a Free Tracking & Ads Audit",
+    "tryTools": "Try the free ads tools",
     "items": {
       "tracking": {
         "metric": "GTM + CAPI",
@@ -346,6 +348,98 @@
     "blog": {
       "title": "Blog — Full-Stack Development & Google Ads Insights | Farid Ismayilov",
       "description": "Articles on web development, Android, AI tooling, and digital growth from Farid Ismayilov."
+    },
+    "tools": {
+      "title": "Free Ads Tools — ROAS Calculator & GTM Checklist | Farid Ismayilov",
+      "description": "Interactive ROAS / break-even CPA calculator and an 8-point GTM conversion tracking readiness checklist."
+    }
+  },
+  "toolsPage": {
+    "label": "Free tools",
+    "title": "Ads math & tracking checks",
+    "subtitle": "Two lightweight tools I use with founders — estimate break-even CPA/ROAS, then score your GTM readiness before we talk.",
+    "tabsLabel": "Choose a tool"
+  },
+  "tools": {
+    "tabs": {
+      "roas": "ROAS & Break-Even CPA",
+      "gtm": "GTM Readiness Checklist"
+    },
+    "roas": {
+      "title": "ROAS & Break-Even CPA Calculator",
+      "text": "Enter your unit economics to see the CPA and ROAS you must clear before ads become profitable — then compare against live campaign numbers.",
+      "aov": "Avg. order / lead value",
+      "aovHint": "Revenue per purchase or value of a qualified lead.",
+      "margin": "Gross margin",
+      "marginHint": "Contribution margin after COGS (not including ad spend).",
+      "spend": "Ad spend (optional)",
+      "spendHint": "Period spend you want to evaluate (week/month).",
+      "revenue": "Attributed revenue (optional)",
+      "revenueHint": "Revenue (or lead value × conversions) from that spend.",
+      "breakEvenCpa": "Break-even CPA",
+      "breakEvenCpaNote": "Max you can pay per conversion before profit hits zero.",
+      "breakEvenRoas": "Break-even ROAS",
+      "breakEvenRoasNote": "Minimum return on ad spend to cover margin.",
+      "currentRoas": "Current ROAS",
+      "currentRoasNote": "Add spend + revenue to compare against break-even.",
+      "aboveBreakEven": "Above break-even — room to scale carefully.",
+      "belowBreakEven": "Below break-even — fix tracking, offers, or bids first.",
+      "profit": "Est. contribution after ads",
+      "profitNote": "Attributed revenue × margin − ad spend.",
+      "ctaText": "Want help pressure-testing these numbers against your Google Ads account?"
+    },
+    "gtm": {
+      "title": "GTM / Conversion Tracking Readiness",
+      "text": "Check the eight foundations I look for before scaling Google Ads. Your score guides whether we start with fixes or growth.",
+      "items": {
+        "container": {
+          "label": "GTM container on every key template",
+          "desc": "Base code loads on homepage, product/lead pages, checkout, and thank-you."
+        },
+        "ga4": {
+          "label": "GA4 Configuration tag is live",
+          "desc": "A single GA4 config fires reliably with a stable measurement ID."
+        },
+        "conversions": {
+          "label": "Primary conversion events are defined",
+          "desc": "Purchase, lead, or signup events map to the business outcome you optimize for."
+        },
+        "enhanced": {
+          "label": "Enhanced conversions / user data where allowed",
+          "desc": "Hashed first-party data improves match quality for Ads and GA4."
+        },
+        "server": {
+          "label": "Server-side or CAPI path for critical events",
+          "desc": "Browser-only tags are fragile — key conversions have a server backup."
+        },
+        "consent": {
+          "label": "Consent Mode (or equivalent) is configured",
+          "desc": "Tags respect consent state without silently dropping all conversion signal."
+        },
+        "adsTags": {
+          "label": "Google Ads conversion linker + conversion tags",
+          "desc": "Click IDs persist and conversions fire once with the right value/currency."
+        },
+        "qa": {
+          "label": "Preview / Tag Assistant QA in the last 30 days",
+          "desc": "Someone verified event names, values, and duplicate fires before scaling spend."
+        }
+      },
+      "bands": {
+        "strong": {
+          "title": "Tracking looks solid",
+          "text": "You’re ready to talk optimization and creative/bidding tests — not emergency plumbing."
+        },
+        "mixed": {
+          "title": "Useful signal, but gaps remain",
+          "text": "Campaigns can run, yet ROAS decisions may be noisy until the missing pieces are fixed."
+        },
+        "weak": {
+          "title": "Fix measurement before scaling",
+          "text": "Spending more now likely optimizes on incomplete data. Start with a tracking audit."
+        }
+      },
+      "ctaText": "Share this score with me and I’ll map the fastest tracking fixes for your stack."
     }
   },
   "errors": {

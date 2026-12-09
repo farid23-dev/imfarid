@@ -13,6 +13,7 @@ export default function ContactPage() {
   const { t } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
   const intent = searchParams.get("intent") === "build" ? "build" : searchParams.get("intent") === "ads" ? "ads" : null;
+  const gtmScore = searchParams.get("score");
   const [visible, setVisible] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
@@ -31,8 +32,13 @@ export default function ContactPage() {
       return {
         title: t("cta.ads"),
         subtitle: t("cta.adsSubtitle"),
-        subject: t("cta.adsSubject"),
+        subject: gtmScore
+          ? `${t("cta.adsSubject")} — GTM score ${gtmScore}`
+          : t("cta.adsSubject"),
         messageHint: t("cta.adsMessageHint"),
+        messageSeed: gtmScore
+          ? `GTM readiness checklist score: ${gtmScore}\n\n`
+          : "",
       };
     }
     if (intent === "build") {
@@ -41,6 +47,7 @@ export default function ContactPage() {
         subtitle: t("cta.buildSubtitle"),
         subject: t("cta.buildSubject"),
         messageHint: t("cta.buildMessageHint"),
+        messageSeed: "",
       };
     }
     return {
@@ -48,8 +55,9 @@ export default function ContactPage() {
       subtitle: t("contactPage.subtitle"),
       subject: "",
       messageHint: t("contactPage.messagePlaceholder"),
+      messageSeed: "",
     };
-  }, [intent, t]);
+  }, [intent, gtmScore, t]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -60,9 +68,12 @@ export default function ContactPage() {
     setFormData((prev) => ({
       ...prev,
       subject: intentCopy.subject || prev.subject,
-      message: prev.message || "",
+      message:
+        intentCopy.messageSeed && !prev.message
+          ? intentCopy.messageSeed
+          : prev.message || "",
     }));
-  }, [intentCopy.subject]);
+  }, [intentCopy.subject, intentCopy.messageSeed]);
 
   const selectIntent = (next) => {
     setSearchParams(next ? { intent: next } : {});

@@ -160,11 +160,11 @@ export default function ServicesPage() {
           <h2>{t("servicesPage.ctaTitle")}</h2>
           <p>{t("servicesPage.ctaText")}</p>
           <div className="services-page__cta-buttons">
-            <Link to="/contact" className="services-page__cta-btn services-page__cta-btn--primary">
-              {t("servicesPage.getInTouch")}
+            <Link to="/contact?intent=ads" className="services-page__cta-btn services-page__cta-btn--primary">
+              {t("cta.ads")}
             </Link>
-            <Link to="/projects" className="services-page__cta-btn services-page__cta-btn--secondary">
-              {t("servicesPage.viewWork")}
+            <Link to="/contact?intent=build" className="services-page__cta-btn services-page__cta-btn--secondary">
+              {t("cta.build")}
             </Link>
           </div>
         </div>

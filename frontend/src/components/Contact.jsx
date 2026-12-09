@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { SOCIAL_LINKS, openEmail } from "../constants/social";
+import IntentCtas from "./IntentCtas";
 import TelegramIcon from "./TelegramIcon";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { useLanguage } from "../i18n/LanguageContext";
@@ -41,19 +41,13 @@ export default function Contact() {
         </div>
 
         <div className="contact__content">
-          <div className="contact__info">
-            <Link to="/contact" className="contact__card">
-              <div className="contact__card-icon">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
-                </svg>
-              </div>
-              <div className="contact__card-text">
-                <span className="contact__card-label">{t("contact.form")}</span>
-                <span className="contact__card-value">{t("contact.formValue")}</span>
-              </div>
-            </Link>
+          <IntentCtas
+            className="contact__intent"
+            primaryClassName="contact__intent-btn contact__intent-btn--primary"
+            secondaryClassName="contact__intent-btn contact__intent-btn--secondary"
+          />
 
+          <div className="contact__info">
             <a href={SOCIAL_LINKS.whatsapp} target="_blank" rel="noopener noreferrer" className="contact__card">
               <div className="contact__card-icon">
                 <WhatsAppIcon size={24} />

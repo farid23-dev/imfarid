@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { submitContactForm } from "../api";
 import Footer from "../components/Footer";
 import Recaptcha, { isRecaptchaConfigured } from "../components/Recaptcha";
@@ -10,6 +11,8 @@ import "../styles/contact-page.css";
 
 export default function ContactPage() {
   const { t } = useLanguage();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const intent = searchParams.get("intent") === "build" ? "build" : searchParams.get("intent") === "ads" ? "ads" : null;
   const [visible, setVisible] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
@@ -23,10 +26,47 @@ export default function ContactPage() {
   const [statusMessage, setStatusMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
+  const intentCopy = useMemo(() => {
+    if (intent === "ads") {
+      return {
+        title: t("cta.ads"),
+        subtitle: t("cta.adsSubtitle"),
+        subject: t("cta.adsSubject"),
+        messageHint: t("cta.adsMessageHint"),
+      };
+    }
+    if (intent === "build") {
+      return {
+        title: t("cta.build"),
+        subtitle: t("cta.buildSubtitle"),
+        subject: t("cta.buildSubject"),
+        messageHint: t("cta.buildMessageHint"),
+      };
+    }
+    return {
+      title: t("contactPage.title"),
+      subtitle: t("contactPage.subtitle"),
+      subject: "",
+      messageHint: t("contactPage.messagePlaceholder"),
+    };
+  }, [intent, t]);
+
   useEffect(() => {
     window.scrollTo(0, 0);
     setTimeout(() => setVisible(true), 100);
   }, []);
+
+  useEffect(() => {
+    setFormData((prev) => ({
+      ...prev,
+      subject: intentCopy.subject || prev.subject,
+      message: prev.message || "",
+    }));
+  }, [intentCopy.subject]);
+
+  const selectIntent = (next) => {
+    setSearchParams(next ? { intent: next } : {});
+  };
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -74,10 +114,24 @@ export default function ContactPage() {
       <section className="contact-page__hero">
         <div className="contact-page__hero-inner">
           <span className="contact-page__label">{t("contactPage.label")}</span>
-          <h1 className="contact-page__title">{t("contactPage.title")}</h1>
-          <p className="contact-page__subtitle">
-            {t("contactPage.subtitle")}
-          </p>
+          <h1 className="contact-page__title">{intentCopy.title}</h1>
+          <p className="contact-page__subtitle">{intentCopy.subtitle}</p>
+          <div className="contact-page__intent-switch">
+            <button
+              type="button"
+              className={`contact-page__intent-btn${intent === "ads" ? " is-active" : ""}`}
+              onClick={() => selectIntent("ads")}
+            >
+              {t("cta.ads")}
+            </button>
+            <button
+              type="button"
+              className={`contact-page__intent-btn${intent === "build" ? " is-active" : ""}`}
+              onClick={() => selectIntent("build")}
+            >
+              {t("cta.build")}
+            </button>
+          </div>
         </div>
       </section>
 
@@ -246,7 +300,7 @@ export default function ContactPage() {
                   onChange={handleChange}
                   required
                   rows="5"
-                  placeholder={t("contactPage.messagePlaceholder")}
+                  placeholder={intentCopy.messageHint}
                 ></textarea>
               </div>
 

@@ -120,17 +120,12 @@ export default function AboutPage() {
           <h2>{t("aboutPage.ctaTitle")}</h2>
           <p>{t("aboutPage.ctaText")}</p>
           <div className="about-page__cta-buttons">
-            <Link to="/contact" className="about-page__cta-btn about-page__cta-btn--primary">
-              {t("aboutPage.getInTouch")}
+            <Link to="/contact?intent=ads" className="about-page__cta-btn about-page__cta-btn--primary">
+              {t("cta.ads")}
             </Link>
-            <a
-              href="/Farid-Ismayilov-resume.pdf?v=2"
-              download="Farid-Ismayilov-resume.pdf"
-              type="application/pdf"
-              className="about-page__cta-btn about-page__cta-btn--secondary"
-            >
-              {t("aboutPage.downloadResume")}
-            </a>
+            <Link to="/contact?intent=build" className="about-page__cta-btn about-page__cta-btn--secondary">
+              {t("cta.build")}
+            </Link>
           </div>
         </div>
       </section>

@@ -1,0 +1,47 @@
+.intent-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.intent-ctas--stack {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.intent-ctas__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.25rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.intent-ctas__btn--ads {
+  background: rgba(0, 229, 255, 0.12);
+  border: 1px solid rgba(0, 229, 255, 0.45);
+  color: var(--cyan);
+}
+
+.intent-ctas__btn--ads:hover {
+  background: rgba(0, 229, 255, 0.2);
+  color: var(--fg);
+  transform: translateY(-2px);
+}
+
+.intent-ctas__btn--build {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: var(--fg);
+}
+
+.intent-ctas__btn--build:hover {
+  border-color: rgba(46, 242, 200, 0.4);
+  background: rgba(46, 242, 200, 0.08);
+  transform: translateY(-2px);
+}

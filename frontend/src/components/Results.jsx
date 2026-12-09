@@ -52,11 +52,11 @@ export default function Results() {
         </div>
 
         <div className="results__cta">
-          <Link to="/contact" className="results__cta-btn">
-            {t("results.cta")}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M5 12h14M12 5l7 7-7 7" />
-            </svg>
+          <Link to="/contact?intent=ads" className="results__cta-btn">
+            {t("cta.ads")}
+          </Link>
+          <Link to="/contact?intent=build" className="results__cta-btn results__cta-btn--secondary">
+            {t("cta.build")}
           </Link>
         </div>
       </div>

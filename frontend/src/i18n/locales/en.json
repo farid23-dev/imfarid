@@ -9,6 +9,16 @@
     "toggleMenu": "Toggle menu",
     "primary": "Primary"
   },
+  "cta": {
+    "ads": "Book a Free Tracking & Ads Audit",
+    "build": "Scope Your Web or Android Build",
+    "adsSubject": "Free Tracking & Ads Audit",
+    "buildSubject": "Web / Android Build Scope",
+    "adsSubtitle": "Tell me about your tracking stack, Google Ads account, and conversion goals — I’ll map gaps and quick wins.",
+    "buildSubtitle": "Share the product you want to ship — web app, landing system, or Android — and I’ll help scope the build path.",
+    "adsMessageHint": "Current ads channels, tracking setup (GTM/CAPI/GA4), and the main conversion problem you’re solving...",
+    "buildMessageHint": "What you want built, preferred stack (if any), timeline, and must-have features..."
+  },
   "hero": {
     "eyebrow": "Full-stack Developer & Media Buyer",
     "tagline": "I build modern web products, run Google Ads campaigns that convert, and shape the future as an Android developer.",
@@ -80,7 +90,7 @@
     "label": "Proof",
     "title": "Engineering + Media Buying",
     "subtitle": "I connect product builds with paid acquisition — tracking, landing pages, and campaign ops under one owner.",
-    "cta": "Talk about growth work",
+    "cta": "Book a Free Tracking & Ads Audit",
     "items": {
       "tracking": {
         "metric": "GTM + CAPI",
@@ -101,8 +111,8 @@
   },
   "contact": {
     "label": "Get In Touch",
-    "title": "Let's Work Together",
-    "subtitle": "Have a project in mind or want to collaborate? Reach out anytime.",
+    "title": "How can I help?",
+    "subtitle": "Pick ads & tracking help, or a web/Android build — then reach me on the channel that works for you.",
     "email": "Email",
     "emailValue": "Open mail app",
     "form": "Contact form",
@@ -146,8 +156,8 @@
     "career4Desc": "Combining product engineering and media buying while growing into Android development.",
     "viewExperience": "View Full Experience",
     "skillsTitle": "Skills Overview",
-    "ctaTitle": "Let's Work Together",
-    "ctaText": "Looking for a developer, media buyer, or technical partner? Let's talk.",
+    "ctaTitle": "How can I help?",
+    "ctaText": "Pick the path that matches your goal — paid growth & measurement, or product engineering.",
     "getInTouch": "Get in Touch",
     "downloadResume": "Download Resume"
   },
@@ -156,8 +166,8 @@
     "title": "Services",
     "subtitle": "Practical engineering and growth services designed to ship faster and perform better.",
     "processTitle": "How I Work",
-    "ctaTitle": "Ready to Start a Project?",
-    "ctaText": "Tell me what you're building — I'll help you turn it into a clear plan and shipped result.",
+    "ctaTitle": "Choose your next step",
+    "ctaText": "Need cleaner conversion tracking and ads performance, or a web/Android build scoped properly?",
     "getInTouch": "Get in Touch",
     "viewWork": "View My Work",
     "items": {
@@ -241,8 +251,8 @@
   },
   "contactPage": {
     "label": "Get in Touch",
-    "title": "Contact Me",
-    "subtitle": "Have a question or want to work together? Feel free to reach out!",
+    "title": "Let’s start with your goal",
+    "subtitle": "Choose an ads audit or a build scope request so I can reply with the right next step.",
     "connectTitle": "Let's Connect",
     "connectText": "I'm always interested in hearing about new projects, collaborations, or opportunities to contribute my skills. Whether you have a question or just want to say hi, I'll get back to you as soon as possible!",
     "email": "Email",

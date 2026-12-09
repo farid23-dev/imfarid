@@ -9,6 +9,16 @@
     "toggleMenu": "Menyunu aç/bağla",
     "primary": "Əsas naviqasiya"
   },
+  "cta": {
+    "ads": "Pulsuz Tracking & Ads Audit sifariş et",
+    "build": "Veb və ya Android layihəni scope et",
+    "adsSubject": "Pulsuz Tracking & Ads Audit",
+    "buildSubject": "Veb / Android Build Scope",
+    "adsSubtitle": "İzləmə stack-iniz, Google Ads hesabınız və konversiya məqsədləriniz haqqında yazın — boşluqları və sürətli qələbələri xəritələyəcəyəm.",
+    "buildSubtitle": "Qurmaq istədiyiniz məhsulu paylaşın — veb app, landing sistemi və ya Android — build yolunu birlikdə scope edək.",
+    "adsMessageHint": "Cari reklam kanalları, izləmə quruluşu (GTM/CAPI/GA4) və əsas konversiya probleminiz...",
+    "buildMessageHint": "Nə qurmaq istəyirsiniz, üstünlük verdiyiiniz stack, timeline və mütləq funksiyalar..."
+  },
   "hero": {
     "eyebrow": "Full-stack Developer və Media Buyer",
     "tagline": "Müasir veb məhsullar qururam, nəticə verən Google Ads kampaniyaları idarə edirəm və Android developer kimi gələcəyə hazırlaşıram.",
@@ -80,7 +90,7 @@
     "label": "Sübut",
     "title": "Mühəndislik + Media Buying",
     "subtitle": "Məhsul hazırlığını pullu trafiklə birləşdirirəm — izləmə, landing page-lər və kampaniya əməliyyatları bir yerdə.",
-    "cta": "Böyümə işi haqqında danışaq",
+    "cta": "Pulsuz Tracking & Ads Audit sifariş et",
     "items": {
       "tracking": {
         "metric": "GTM + CAPI",
@@ -101,8 +111,8 @@
   },
   "contact": {
     "label": "Əlaqə",
-    "title": "Gəlin birlikdə işləyək",
-    "subtitle": "Layihəniz var və ya əməkdaşlıq etmək istəyirsiniz? İstənilən vaxt yazın.",
+    "title": "Necə kömək edə bilərəm?",
+    "subtitle": "Ads və izləmə, yaxud veb/Android build seçin — sonra sizin üçün rahat kanaldan yazın.",
     "email": "E-poçt",
     "emailValue": "Poçt tətbiqini aç",
     "form": "Əlaqə formu",
@@ -146,8 +156,8 @@
     "career4Desc": "Məhsul mühəndisliyi və media buyingi birləşdirərək Android developmentə doğru inkişaf edirəm.",
     "viewExperience": "Tam təcrübəyə bax",
     "skillsTitle": "Bacarıqlara ümumi baxış",
-    "ctaTitle": "Gəlin birlikdə işləyək",
-    "ctaText": "Developer, media buyer və ya texniki tərəfdaş axtarırsınız? Gəlin danışaq.",
+    "ctaTitle": "Necə kömək edə bilərəm?",
+    "ctaText": "Məqsədinizə uyğun yolu seçin — pullu böyümə və ölçmə, yaxud məhsul mühəndisliyi.",
     "getInTouch": "Əlaqə saxla",
     "downloadResume": "CV yüklə"
   },
@@ -156,8 +166,8 @@
     "title": "Xidmətlər",
     "subtitle": "Daha tez göndərmək və daha yaxşı nəticə almaq üçün praktiki mühəndislik və growth xidmətləri.",
     "processTitle": "Necə işləyirəm",
-    "ctaTitle": "Layihəyə başlamağa hazırsınız?",
-    "ctaText": "Nə qurduğunuzu deyin — onu aydın plana və hazır nəticəyə çevirməyə kömək edəcəyəm.",
+    "ctaTitle": "Növbəti addımı seçin",
+    "ctaText": "Daha təmiz konversiya izləməsi və ads performansı lazımdır, yoxsa veb/Android build düzgün scope olunmalıdır?",
     "getInTouch": "Əlaqə saxla",
     "viewWork": "İşlərimə bax",
     "items": {
@@ -241,8 +251,8 @@
   },
   "contactPage": {
     "label": "Əlaqə",
-    "title": "Mənimlə əlaqə",
-    "subtitle": "Sualınız var və ya birlikdə işləmək istəyirsiniz? Yazmaqdan çəkinməyin!",
+    "title": "Məqsədinizdən başlayaq",
+    "subtitle": "Ads audit və ya build scope seçin ki, düzgün növbəti addımla cavab verim.",
     "connectTitle": "Gəlin əlaqə saxlayaq",
     "connectText": "Yeni layihələr, əməkdaşlıqlar və bacarıqlarımı tətbiq edə biləcəyim imkanlar mənə həmişə maraqlıdır. İstər sualınız olsun, istərsə sadəcə salam yazın — mümkün qədər tez cavab verəcəyəm!",
     "email": "E-poçt",

@@ -41,6 +41,38 @@
   transform: translateY(0);
 }
 
+.contact-page__intent-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.contact-page__intent-btn {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  color: rgba(255, 255, 255, 0.72);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.contact-page__intent-btn:hover {
+  color: var(--fg);
+  border-color: rgba(0, 229, 255, 0.35);
+}
+
+.contact-page__intent-btn.is-active {
+  color: var(--cyan);
+  border-color: rgba(0, 229, 255, 0.5);
+  background: rgba(0, 229, 255, 0.1);
+}
+
 .contact-page__label {
   display: inline-block;
   font-size: 0.75rem;

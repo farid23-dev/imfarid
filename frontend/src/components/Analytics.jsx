@@ -19,22 +19,32 @@ function getVisitorId() {
   }
 }
 
+function scheduleIdle(fn) {
+  if (typeof window === "undefined") return () => {};
+  if ("requestIdleCallback" in window) {
+    const id = window.requestIdleCallback(() => fn(), { timeout: 3000 });
+    return () => window.cancelIdleCallback?.(id);
+  }
+  const id = window.setTimeout(fn, 1200);
+  return () => window.clearTimeout(id);
+}
+
 /**
  * Privacy-light first-party analytics: path + anonymous visitor id only.
- * No cookies for ads, no third-party scripts, no paid service.
+ * Deferred via requestIdleCallback so pageviews never block input responsiveness.
  */
 export default function Analytics() {
   const location = useLocation();
   const lastSent = useRef("");
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined") return undefined;
 
     const pathOnly = location.pathname || "/";
-    if (pathOnly.startsWith("/admin")) return;
+    if (pathOnly.startsWith("/admin")) return undefined;
 
     const key = `${pathOnly}|${location.search || ""}`;
-    if (lastSent.current === key) return;
+    if (lastSent.current === key) return undefined;
     lastSent.current = key;
 
     const body = JSON.stringify({
@@ -42,12 +52,14 @@ export default function Analytics() {
       visitorId: getVisitorId(),
     });
 
-    fetch(`${API_URL}/analytics/pageview`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body,
-      keepalive: true,
-    }).catch(() => {});
+    return scheduleIdle(() => {
+      fetch(`${API_URL}/analytics/pageview`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body,
+        keepalive: true,
+      }).catch(() => {});
+    });
   }, [location.pathname, location.search]);
 
   return null;

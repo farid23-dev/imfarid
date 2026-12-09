@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import { Outlet, NavLink, useNavigate } from "react-router-dom";
 import { logout, verifyToken } from "../../api/admin";
 import CustomCursor from "../../components/CustomCursor";
@@ -142,7 +142,9 @@ export default function AdminLayout() {
         </header>
 
         <main className="admin__content">
-          <Outlet />
+          <Suspense fallback={<div className="admin-page__loading">Loading…</div>}>
+            <Outlet />
+          </Suspense>
         </main>
       </div>
 

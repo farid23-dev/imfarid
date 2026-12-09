@@ -348,6 +348,15 @@
       "description": "Farid İsmayılovdan veb development, Android, AI alətləri və rəqəmsal böyümə haqqında yazılar."
     }
   },
+  "errors": {
+    "notFoundTitle": "Bu səhifə mövcud deyil",
+    "notFoundText": "Keçid köhnə və ya səhv ola bilər. Portfolioya qayıdın və ya əlaqə saxlayın.",
+    "serverTitle": "Xəta baş verdi",
+    "serverText": "Tətbiqdə problem yarandı. Bir az sonra yenidən cəhd edin, yaxud layihələrə və əlaqəyə keçin.",
+    "backHome": "Ana səhifə",
+    "viewProjects": "Layihələrə bax",
+    "contact": "Əlaqə"
+  },
   "floating": {
     "groupLabel": "Sürətli əlaqə",
     "whatsapp": "WhatsApp-da yazın",

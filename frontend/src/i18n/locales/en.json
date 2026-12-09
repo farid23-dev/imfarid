@@ -348,6 +348,15 @@
       "description": "Articles on web development, Android, AI tooling, and digital growth from Farid Ismayilov."
     }
   },
+  "errors": {
+    "notFoundTitle": "This page doesn’t exist",
+    "notFoundText": "The link may be outdated or mistyped. Jump back into the portfolio or get in touch.",
+    "serverTitle": "Something went wrong",
+    "serverText": "The app hit a snag. Try again in a moment, or head to projects and contact.",
+    "backHome": "Back home",
+    "viewProjects": "View projects",
+    "contact": "Contact"
+  },
   "floating": {
     "groupLabel": "Quick contact",
     "whatsapp": "Chat on WhatsApp",

@@ -50,7 +50,18 @@ export default function DocumentMeta() {
       return;
     }
 
-    const key = ROUTE_KEYS[path] || "home";
+    const key = ROUTE_KEYS[path];
+    if (!key) {
+      applyPageMeta({
+        title: `${t("errors.notFoundTitle")} — Farid Ismayilov`,
+        description: t("errors.notFoundText"),
+        path,
+        noindex: true,
+        image: OG_IMAGES.default,
+      });
+      return;
+    }
+
     applyPageMeta({
       title: t(`seo.${key}.title`),
       description: t(`seo.${key}.description`),

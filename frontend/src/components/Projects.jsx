@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { fetchFeaturedProjects } from "../api";
 import { useLanguage } from "../i18n/LanguageContext";
 import LikeButton from "./LikeButton";
-import { projectShowsLiveUrl } from "../utils/projectCategories";
+import { projectCanVisitSite } from "../utils/projectCategories";
 import "../styles/projects.css";
 
 const DISPLAY_COUNT = 3;
@@ -98,7 +98,7 @@ export default function Projects() {
                       <h3 className="projects__name">{title}</h3>
                       <div className="projects__meta">
                         <LikeButton type="projects" id={project.id} initialCount={project.like_count || 0} size="compact" />
-                        {projectShowsLiveUrl(project.category) && project.live_url && (
+                        {projectCanVisitSite(project) && (
                           <a
                             href={project.live_url}
                             target="_blank"

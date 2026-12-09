@@ -4,7 +4,7 @@ import { fetchProjects } from "../api";
 import Footer from "../components/Footer";
 import LikeButton from "../components/LikeButton";
 import { useLanguage } from "../i18n/LanguageContext";
-import { projectShowsLiveUrl } from "../utils/projectCategories";
+import { projectCanVisitSite } from "../utils/projectCategories";
 import "../styles/projects-page.css";
 
 export default function ProjectsPage() {
@@ -124,7 +124,7 @@ export default function ProjectsPage() {
                       )}
                       <div className="projects-page__card-overlay">
                         <div className="projects-page__card-links">
-                          {projectShowsLiveUrl(project.category) && project.live_url && (
+                          {projectCanVisitSite(project) && (
                             <a
                               href={project.live_url}
                               target="_blank"
@@ -167,7 +167,7 @@ export default function ProjectsPage() {
                       )}
                       <div className="projects-page__card-actions">
                         <LikeButton type="projects" id={project.id} initialCount={project.like_count || 0} size="compact" />
-                        {projectShowsLiveUrl(project.category) && project.live_url && (
+                        {projectCanVisitSite(project) && (
                           <a
                             href={project.live_url}
                             target="_blank"

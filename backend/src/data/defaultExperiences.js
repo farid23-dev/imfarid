@@ -8,8 +8,8 @@ export const defaultExperiences = [
     location_az: "Uzaqdan",
     start_date: "August 2026",
     start_date_az: "Avqust 2026",
-    end_date: "Present",
-    end_date_az: "Hazırda",
+    end_date: "December 2026",
+    end_date_az: "Dekabr 2026",
     description: [
       "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking systems",
       "Managed server-side hosting environments, including configuration, deployment, and maintenance",
@@ -56,8 +56,8 @@ export const defaultExperiences = [
     location_az: "Hibrid",
     start_date: "June 2026",
     start_date_az: "İyun 2026",
-    end_date: "Present",
-    end_date_az: "Hazırda",
+    end_date: "December 2026",
+    end_date_az: "Dekabr 2026",
     description: [
       "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking systems",
       "Managed server-side hosting environments, including configuration, deployment, and maintenance",
@@ -81,8 +81,8 @@ export const defaultExperiences = [
     location_az: "Ofisdən",
     start_date: "May 2026",
     start_date_az: "May 2026",
-    end_date: "Present",
-    end_date_az: "Hazırda",
+    end_date: "October 2026",
+    end_date_az: "Oktyabr 2026",
     description: [
       "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking systems",
       "Managed server-side hosting environments, including configuration, deployment, and maintenance",

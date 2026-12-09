@@ -54,6 +54,11 @@ const normalizeProject = (body, existing = {}) => {
     existing.image ||
     "";
 
+  const expired = Boolean(body.expired ?? existing.expired ?? false);
+  const rawLiveUrl = showsLiveUrl(resolvedCategory)
+    ? (body.live_url ?? existing.live_url ?? "")
+    : "";
+
   return {
     title: body.title ?? existing.title ?? "",
     title_az: body.title_az ?? existing.title_az ?? "",
@@ -62,16 +67,15 @@ const normalizeProject = (body, existing = {}) => {
     description_az: body.description_az ?? existing.description_az ?? "",
     cover_image: cover,
     image: cover,
-    live_url: showsLiveUrl(resolvedCategory)
-      ? (body.live_url ?? existing.live_url ?? "")
-      : "",
+    // Expired projects keep screenshots but must not expose dead outbound links.
+    live_url: expired ? "" : rawLiveUrl,
     github_url: body.github_url ?? existing.github_url ?? "",
     technologies: normalizeTechnologies(
       body.technologies ?? existing.technologies ?? []
     ),
     category: resolvedCategory,
     featured: Boolean(body.featured ?? existing.featured ?? false),
-    expired: Boolean(body.expired ?? existing.expired ?? false),
+    expired,
     for_sale: Boolean(body.for_sale ?? existing.for_sale ?? false),
     sort_order: body.sort_order ?? existing.sort_order ?? 0,
     created_at: existing.created_at,
@@ -81,16 +85,18 @@ const normalizeProject = (body, existing = {}) => {
 const coerceProject = (project) => {
   const category = normalizeCategory(project.category);
   const cover = project.cover_image || project.image || "";
+  const expired = Boolean(project.expired);
   return {
     ...project,
     category,
     cover_image: cover,
     image: cover,
-    live_url: showsLiveUrl(category) ? project.live_url || "" : "",
+    live_url:
+      !expired && showsLiveUrl(category) ? project.live_url || "" : "",
     github_url: project.github_url || "",
     technologies: normalizeTechnologies(project.technologies),
     featured: Boolean(project.featured),
-    expired: Boolean(project.expired),
+    expired,
     for_sale: Boolean(project.for_sale),
   };
 };

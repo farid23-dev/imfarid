@@ -276,6 +276,11 @@ export default function AdminProjects() {
               {formData.category === "app" && (
                 <p className="admin-form__hint">Apps do not show Visit Site. If a GitHub URL is set, Visit Git will appear.</p>
               )}
+              {formData.expired && projectShowsLiveUrl(formData.category) && (
+                <p className="admin-form__hint">
+                  Expired projects never show Visit Site on the public site. Saving clears the live URL so crawlers are not sent to dead domains.
+                </p>
+              )}
               <div className="admin-form__field admin-form__field--checkbox">
                 <label>
                   <input
@@ -293,7 +298,7 @@ export default function AdminProjects() {
                     checked={formData.expired}
                     onChange={(e) => setFormData({ ...formData, expired: e.target.checked })}
                   />
-                  Expired (shows Expired label on the site)
+                  Expired (badge only; Visit Site is hidden)
                 </label>
               </div>
               <div className="admin-form__field admin-form__field--checkbox">
@@ -347,7 +352,7 @@ export default function AdminProjects() {
                   <td className="admin-table__drag-col"><DragHandle {...getHandleProps(index)} /></td>
                   <td>
                     <strong>{project.title}</strong>
-                    {projectShowsLiveUrl(project.category) && project.live_url && (
+                    {projectShowsLiveUrl(project.category) && project.live_url && !project.expired && (
                       <a href={project.live_url} target="_blank" rel="noopener noreferrer" className="admin-table__link">
                         ↗
                       </a>

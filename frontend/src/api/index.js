@@ -26,6 +26,17 @@ export async function fetchEducation() {
   }
 }
 
+export async function fetchCertifications() {
+  try {
+    const response = await fetch(`${API_URL}/certifications`, fetchOptions);
+    if (!response.ok) throw new Error("Failed to fetch");
+    return await response.json();
+  } catch (error) {
+    console.error("Error fetching certifications:", error);
+    return null;
+  }
+}
+
 export async function fetchProjects() {
   try {
     const response = await fetch(`${API_URL}/projects`, fetchOptions);

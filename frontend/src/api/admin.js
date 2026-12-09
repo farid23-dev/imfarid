@@ -179,6 +179,55 @@ export async function reorderProjects(ids) {
   return data;
 }
 
+// === CERTIFICATIONS ===
+export async function fetchAllCertifications() {
+  const response = await fetch(`${API_URL}/certifications`, { headers: authHeaders() });
+  if (!response.ok) throw new Error("Failed to fetch certifications");
+  return response.json();
+}
+
+export async function createCertification(item) {
+  const response = await fetch(`${API_URL}/certifications`, {
+    method: "POST",
+    headers: authHeaders(),
+    body: JSON.stringify(item),
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error);
+  return data;
+}
+
+export async function updateCertification(id, item) {
+  const response = await fetch(`${API_URL}/certifications/${id}`, {
+    method: "PUT",
+    headers: authHeaders(),
+    body: JSON.stringify(item),
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error);
+  return data;
+}
+
+export async function deleteCertification(id) {
+  const response = await fetch(`${API_URL}/certifications/${id}`, {
+    method: "DELETE",
+    headers: authHeaders(),
+  });
+  if (!response.ok) throw new Error("Failed to delete certification");
+  return response.json();
+}
+
+export async function reorderCertifications(ids) {
+  const response = await fetch(`${API_URL}/certifications/reorder`, {
+    method: "PUT",
+    headers: authHeaders(),
+    body: JSON.stringify({ ids }),
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error || "Failed to reorder certifications");
+  return data;
+}
+
 // === EDUCATION ===
 export async function fetchAllEducation() {
   const response = await fetch(`${API_URL}/education`, { headers: authHeaders() });

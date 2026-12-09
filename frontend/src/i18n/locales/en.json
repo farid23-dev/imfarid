@@ -59,6 +59,13 @@
     "loading": "Loading education...",
     "empty": "Education entries will appear here soon."
   },
+  "certifications": {
+    "label": "Credentials",
+    "title": "Certifications",
+    "subtitle": "Practical programs that sharpened full-stack and Android craft.",
+    "loading": "Loading certifications...",
+    "empty": "Certifications will appear here soon."
+  },
   "skills": {
     "label": "What I Work With",
     "title": "Skills & Technologies",

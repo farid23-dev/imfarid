@@ -148,6 +148,24 @@ ALTER TABLE education ENABLE ROW LEVEL SECURITY;
 DROP POLICY IF EXISTS "Public read education" ON education;
 CREATE POLICY "Public read education" ON education FOR SELECT USING (true);
 
+-- Certifications table
+CREATE TABLE IF NOT EXISTS certifications (
+  id SERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  title_az TEXT,
+  organization TEXT NOT NULL,
+  organization_az TEXT,
+  year TEXT,
+  year_az TEXT,
+  sort_order INTEGER DEFAULT 0,
+  created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+  updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+);
+
+ALTER TABLE certifications ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS "Public read certifications" ON certifications;
+CREATE POLICY "Public read certifications" ON certifications FOR SELECT USING (true);
+
 -- Blog comments (durable; used instead of local JSON when Supabase is configured)
 CREATE TABLE IF NOT EXISTS blog_comments (
   id BIGSERIAL PRIMARY KEY,

@@ -1,0 +1,127 @@
+.certs {
+  padding: 5.5rem 1.5rem;
+  background: linear-gradient(180deg, rgba(10, 15, 25, 1) 0%, var(--bg) 100%);
+  position: relative;
+}
+
+.certs--about {
+  padding: 3.5rem 1.5rem 5rem;
+  background: var(--bg);
+}
+
+.certs::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(46, 242, 200, 0.2), transparent);
+}
+
+.certs__inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.certs__header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.certs.is-visible .certs__header {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.certs__label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 1rem;
+}
+
+.certs__title {
+  margin: 0 0 0.7rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 2.85rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.certs__subtitle {
+  margin: 0 auto;
+  max-width: 34rem;
+  color: rgba(255, 255, 255, 0.58);
+  line-height: 1.6;
+}
+
+.certs__loading,
+.certs__empty {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 1.5rem;
+}
+
+.certs__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+@media (min-width: 720px) {
+  .certs__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.certs__card {
+  padding: 1.25rem 1.35rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.02);
+  opacity: 0;
+  transform: translateY(14px);
+  animation: certsIn 0.5s ease forwards;
+  animation-play-state: paused;
+}
+
+.certs.is-visible .certs__card {
+  animation-play-state: running;
+}
+
+@keyframes certsIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.certs__name {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.certs__org {
+  margin: 0;
+  font-weight: 600;
+  color: var(--cyan);
+}
+
+.certs__year {
+  display: inline-block;
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.5);
+}

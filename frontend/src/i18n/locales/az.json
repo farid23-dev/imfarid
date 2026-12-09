@@ -59,6 +59,13 @@
     "loading": "Təhsil yüklənir...",
     "empty": "Təhsil qeydləri tezliklə burada görünəcək."
   },
+  "certifications": {
+    "label": "Sertifikatlar",
+    "title": "Sertifikatlar",
+    "subtitle": "Full-stack və Android bacarıqlarını gücləndirən praktiki proqramlar.",
+    "loading": "Sertifikatlar yüklənir...",
+    "empty": "Sertifikatlar tezliklə burada görünəcək."
+  },
   "skills": {
     "label": "İşlədiyim sahələr",
     "title": "Bacarıqlar və texnologiyalar",

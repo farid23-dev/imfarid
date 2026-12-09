@@ -6,6 +6,7 @@ import {
   fetchMessages,
   fetchAllExperiences,
   fetchAllEducation,
+  fetchAllCertifications,
   fetchLikesSummary,
   fetchComments,
 } from "../../api/admin";
@@ -20,6 +21,7 @@ export default function AdminDashboard() {
     unreadComments: 0,
     experiences: 0,
     education: 0,
+    certifications: 0,
     postLikes: 0,
     projectLikes: 0,
     totalLikes: 0,
@@ -30,15 +32,17 @@ export default function AdminDashboard() {
   useEffect(() => {
     const loadData = async () => {
       try {
-        const [posts, projects, messages, experiences, education, likes, comments] = await Promise.all([
-          fetchAllPosts().catch(() => []),
-          fetchAllProjects().catch(() => []),
-          fetchMessages().catch(() => []),
-          fetchAllExperiences().catch(() => []),
-          fetchAllEducation().catch(() => []),
-          fetchLikesSummary().catch(() => ({ totals: { posts: 0, projects: 0, all: 0 } })),
-          fetchComments().catch(() => []),
-        ]);
+        const [posts, projects, messages, experiences, education, certifications, likes, comments] =
+          await Promise.all([
+            fetchAllPosts().catch(() => []),
+            fetchAllProjects().catch(() => []),
+            fetchMessages().catch(() => []),
+            fetchAllExperiences().catch(() => []),
+            fetchAllEducation().catch(() => []),
+            fetchAllCertifications().catch(() => []),
+            fetchLikesSummary().catch(() => ({ totals: { posts: 0, projects: 0, all: 0 } })),
+            fetchComments().catch(() => []),
+          ]);
 
         setStats({
           posts: posts.length,
@@ -49,6 +53,7 @@ export default function AdminDashboard() {
           unreadComments: comments.filter((c) => !c.read).length,
           experiences: experiences.length,
           education: education.length,
+          certifications: certifications.length,
           postLikes: likes?.totals?.posts || 0,
           projectLikes: likes?.totals?.projects || 0,
           totalLikes: likes?.totals?.all || 0,
@@ -134,6 +139,20 @@ export default function AdminDashboard() {
             <span className="admin-stat__label">Education</span>
           </div>
           <Link to="/admin/education" className="admin-stat__link">Manage →</Link>
+        </div>
+
+        <div className="admin-stat">
+          <div className="admin-stat__icon admin-stat__icon--experiences">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+          </div>
+          <div className="admin-stat__info">
+            <span className="admin-stat__value">{stats.certifications}</span>
+            <span className="admin-stat__label">Certifications</span>
+          </div>
+          <Link to="/admin/certifications" className="admin-stat__link">Manage →</Link>
         </div>
 
         <div className="admin-stat">

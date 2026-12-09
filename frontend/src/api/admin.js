@@ -430,3 +430,32 @@ export async function fetchAnalytics(period = "30d") {
   if (!response.ok) throw new Error(data.error || "Failed to fetch analytics");
   return data;
 }
+
+// === CV ===
+export async function fetchCvList() {
+  const response = await fetch(`${API_URL}/cv`, { headers: authHeaders() });
+  if (!response.ok) throw new Error("Failed to fetch CVs");
+  return response.json();
+}
+
+export async function fetchCv(id) {
+  const response = await fetch(`${API_URL}/cv/${id}`, { headers: authHeaders() });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.error || "Failed to fetch CV");
+  return data;
+}
+
+export async function saveCv(id, cv) {
+  const response = await fetch(`${API_URL}/cv/${id}`, {
+    method: "PUT",
+    headers: authHeaders(),
+    body: JSON.stringify(cv),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.error || "Failed to save CV");
+  return data;
+}
+
+export function getCvHtmlUrl(id) {
+  return `${API_URL}/cv/${id}/html`;
+}

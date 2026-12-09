@@ -27,6 +27,7 @@ const AdminExperiences = lazy(() => import("./pages/admin/AdminExperiences"));
 const AdminEducation = lazy(() => import("./pages/admin/AdminEducation"));
 const AdminCertifications = lazy(() => import("./pages/admin/AdminCertifications"));
 const AdminAnalytics = lazy(() => import("./pages/admin/AdminAnalytics"));
+const AdminCv = lazy(() => import("./pages/admin/AdminCv"));
 
 function AdminFallback() {
   return <div className="admin-page__loading">Loading…</div>;
@@ -77,6 +78,7 @@ export default function App() {
             <Route path="experiences" element={<AdminExperiences />} />
             <Route path="education" element={<AdminEducation />} />
             <Route path="certifications" element={<AdminCertifications />} />
+            <Route path="cv" element={<AdminCv />} />
             <Route path="analytics" element={<AdminAnalytics />} />
           </Route>
 

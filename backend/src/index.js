@@ -14,6 +14,7 @@ import uploadRouter from "./routes/upload.js";
 import likesRouter from "./routes/likes.js";
 import commentsRouter from "./routes/comments.js";
 import analyticsRouter from "./routes/analytics.js";
+import cvRouter from "./routes/cv.js";
 import sitemapRouter from "./routes/sitemap.js";
 
 const app = express();
@@ -42,6 +43,7 @@ app.use("/api/upload", uploadRouter);
 app.use("/api/likes", likesRouter);
 app.use("/api/comments", commentsRouter);
 app.use("/api/analytics", analyticsRouter);
+app.use("/api/cv", cvRouter);
 app.use("/sitemap.xml", sitemapRouter);
 app.use("/api/sitemap.xml", sitemapRouter);
 

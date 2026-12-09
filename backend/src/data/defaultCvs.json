@@ -1,0 +1,462 @@
+{
+  "it": {
+    "id": "it",
+    "label": "IT / Full-Stack",
+    "name": "Farid Ismayilov",
+    "jobTitle": "IT Specialist | Full-Stack Web Developer",
+    "contact": {
+      "location": "Baku, Azerbaijan",
+      "phone": "+994 51 301 99 71",
+      "email": "ismayilovf@outlook.com",
+      "website": "https://www.imfarid.com",
+      "websiteLabel": "imfarid.com\">www.imfarid.com",
+      "linkedin": "https://www.linkedin.com/in/ismayilov24",
+      "linkedinLabel": "linkedin.com/in/ismayilov24\">linkedin.com/in/ismayilov24",
+      "github": "https://github.com/farid23-dev",
+      "githubLabel": "github.com/farid23-dev\">github.com/farid23-dev"
+    },
+    "summary": "IT Specialist and Full-Stack Web Developer with hands-on expertise in building and deploying web applications using PHP, Next.js, React, and C# (former). Skilled in managing hosting environments, domains and DNS, implementing RESTful APIs, and integrating tracking and traffic filtering systems. Experienced in IT operations, production monitoring, and delivering technical support in remote and hybrid teams. Additional background in performance marketing and Android development with Kotlin (MVVM, Room, Retrofit, Coroutines).",
+    "experiences": [
+      {
+        "company": "Meridian Media",
+        "date": "August 2026 - December 2026",
+        "position": "Lead IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Providing technical support to the customers"
+        ]
+      },
+      {
+        "company": "Kodely",
+        "date": "August 2026 - Current",
+        "position": "Co-Founder & CTO",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Providing technical support to the customers"
+        ]
+      },
+      {
+        "company": "Lumex Ltd.",
+        "date": "June 2026 - December 2026",
+        "position": "Lead IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "Solidleads Ltd.",
+        "date": "May 2026 - October 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "ROI House",
+        "date": "March 2026 - June 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "Traffbraza LLC",
+        "date": "December 2025 - July 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "ROI House",
+        "date": "July 2025 - January 2026",
+        "position": "Affiliate Mediabuyer",
+        "location": "Remote",
+        "bullets": [
+          "Launched and optimized performance-driven campaigns through Google Ads for affiliate offers",
+          "Monitored campaign performance, budgets, and conversion tracking to maximize ROI and lead quality"
+        ]
+      },
+      {
+        "company": "Traffle Agency",
+        "date": "January 2025 - November 2025",
+        "position": "IT Specialist and IT Operations Manager",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed hosting environments, server configurations, and technical infrastructure",
+          "Oversaw IT operations to ensure smooth workflow, system stability, and timely project delivery",
+          "Coordinated technical processes between development and marketing teams to maintain operational efficiency"
+        ]
+      },
+      {
+        "company": "Selcany.com, Kennzy.com & Hexamats.com - Solidleads Ltd. Side Projects",
+        "date": "January 2022 - February 2023",
+        "position": "Ecommerce Manager",
+        "location": "Hybrid",
+        "bullets": [
+          "Managed technical operations of three e-commerce platforms, ensuring website stability, performance, and user experience",
+          "Oversaw hosting environments, frontend updates, and platform maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems"
+        ]
+      },
+      {
+        "company": "Solidleads Ltd.",
+        "date": "February 2021 - April 2025",
+        "position": "IT Specialist and Affiliate Mediabuyer",
+        "location": "On-site",
+        "bullets": [
+          "Developed and deployed PHP-based websites integrated with internal affiliate and tracking systems",
+          "Managed hosting environments, server configurations, and technical infrastructure for performance campaigns",
+          "Managed high-budget advertising campaigns across Google Ads, Microsoft (Bing) Ads, Meta Ads, Kayzen, UAC, and in-app traffic sources",
+          "Optimized campaigns through audience targeting, bid strategies, funnel testing, and continuous performance analysis",
+          "Executed App Store Optimization (ASO) strategies to improve app visibility, organic traffic, and conversion rates",
+          "Monitored and scaled campaigns based on KPIs such as CPA, ROI, and lifetime value (LTV), ensuring efficient budget allocation"
+        ]
+      },
+      {
+        "company": "SM Consulting",
+        "date": "September 2020 - January 2021",
+        "position": "Full Stack Web Developer Intern",
+        "location": "On-site",
+        "bullets": [
+          "Developed web applications using C# and .NET technologies, implementing business logic and application features",
+          "Built and maintained responsive front-end interfaces using HTML, CSS, and JavaScript",
+          "Collaborated with team members to implement new functionalities, debug issues, and improve overall code quality"
+        ]
+      },
+      {
+        "company": "Zipatto Smart Home Systems",
+        "date": "December 2019 - February 2020",
+        "position": "Full Stack Web Developer Intern",
+        "location": "On-site",
+        "bullets": [
+          "Developed web applications using C# and .NET technologies, implementing business logic and application features",
+          "Built and maintained responsive front-end interfaces using HTML, CSS, and JavaScript",
+          "Collaborated with team members to implement new functionalities, debug issues, and improve overall code quality"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master's Degree in Computer Engineering",
+        "date": "September 2021 - June 2023",
+        "school": "Odlar Yurdu University"
+      },
+      {
+        "degree": "Bachelor's Degree in Computer Sciences",
+        "date": "September 2017 - June 2021",
+        "school": "Azerbaijan Oil and Industrial University"
+      }
+    ],
+    "skills": [
+      {
+        "label": "Programming Languages",
+        "items": "PHP, JavaScript, Next.js, React.js, C# (former), Kotlin, Dart (former), Flutter (former)"
+      },
+      {
+        "label": "Development Principles",
+        "items": "Clean Code, SOLID Principles, Object-Oriented Programming (OOP), Version Control (Git)"
+      },
+      {
+        "label": "Web Development",
+        "items": "HTML5, CSS3, React.js, Next.js, Responsive Web Design, SQL, Supabase, REST API Integration"
+      },
+      {
+        "label": "Hosting and Deployment",
+        "items": "Web Hosting Management, Domain and DNS Configuration, Production Deployment, Server and Infrastructure Monitoring, CI/CD (GitHub Actions, GitLab CI/CD), Vercel, Netlify"
+      },
+      {
+        "label": "AI Tools",
+        "items": "ChatGPT, Claude, Gemini, Perplexity, Cursor, Antigravity, Grok"
+      },
+      {
+        "label": "Tools",
+        "items": "Git, GitHub, Microsoft Office, Google Workspace, Figma, Jira, Trello, Notion, Monday, Slack, Microsoft Teams, Google Cloud Platform, Android Studio, Gradle"
+      },
+      {
+        "label": "Mobile Development",
+        "items": "Android (Kotlin), MVVM Architecture, Room Database, Retrofit, Coroutines, RESTful APIs, Hilt / Dagger (Basic), Flow / StateFlow (Basic), Firebase, Material Design, LiveData, Data Binding, Google Play Console"
+      },
+      {
+        "label": "Digital Marketing",
+        "items": "Google Ads (UAC), App Store Optimization (ASO), In-App Advertising, Conversion Tracking, Performance Monitoring (CPA, ROI, LTV)"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Azerbaijani",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Upper Intermediate"
+      },
+      {
+        "name": "Turkish",
+        "level": "Upper Intermediate"
+      },
+      {
+        "name": "Russian",
+        "level": "Elementary"
+      }
+    ],
+    "certifications": [
+      "Full Stack Web Development – Millisoft",
+      "Android Development – Matrix Academy"
+    ]
+  },
+  "android": {
+    "id": "android",
+    "label": "Android",
+    "name": "Farid Ismayilov",
+    "jobTitle": "Android Developer | Full-Stack Web Developer",
+    "contact": {
+      "location": "Baku, Azerbaijan",
+      "phone": "+994 51 301 99 71",
+      "email": "ismayilovf@outlook.com",
+      "website": "https://www.imfarid.com",
+      "websiteLabel": "imfarid.com\">www.imfarid.com",
+      "linkedin": "https://www.linkedin.com/in/ismayilov24",
+      "linkedinLabel": "linkedin.com/in/ismayilov24\">linkedin.com/in/ismayilov24",
+      "github": "https://github.com/farid23-dev",
+      "githubLabel": "github.com/farid23-dev\">github.com/farid23-dev"
+    },
+    "summary": "Motivated Android Developer with a strong foundation in Kotlin and modern Android architecture patterns including MVVM, Room Database, Retrofit, and Coroutines. Experienced Full-Stack Web Developer with hands-on expertise in building and deploying web applications using C#(former), PHP, Next.js and React. Skilled in managing hosting environments, implementing RESTful APIs, and integrating tracking and traffic filtering systems. Background in performance marketing provides unique insight into user acquisition, conversion optimization, and data-driven development. Eager to contribute to mobile engineering teams and deliver high-quality, user-focused Android applications.",
+    "experiences": [
+      {
+        "company": "Meridian Media",
+        "date": "August 2026 - December 2026",
+        "position": "Lead IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Providing technical support to the customers"
+        ]
+      },
+      {
+        "company": "Kodely",
+        "date": "August 2026 - Current",
+        "position": "Co-Founder & CTO",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Providing technical support to the customers"
+        ]
+      },
+      {
+        "company": "Lumex Ltd.",
+        "date": "June 2026 - December 2026",
+        "position": "Lead IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance",
+          "Coordinated product management, inventory workflows, and order processing systems",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "Solidleads Ltd.",
+        "date": "May 2026 - October 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "ROI House",
+        "date": "March 2026 - June 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "Traffbraza LLC",
+        "date": "December 2025 - July 2026",
+        "position": "IT Specialist",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed server-side hosting environments, including configuration, deployment, and maintenance",
+          "Implemented tracking solutions (pixels, analytics, data flow) to ensure accurate performance monitoring",
+          "Monitored production environments and resolved hosting, domain, and deployment-related issues"
+        ]
+      },
+      {
+        "company": "ROI House",
+        "date": "July 2025 - January 2026",
+        "position": "Affiliate Mediabuyer",
+        "location": "Remote",
+        "bullets": [
+          "Launched and optimized performance-driven campaigns through Google Ads for affiliate offers",
+          "Monitored campaign performance, budgets, and conversion tracking to maximize ROI and lead quality"
+        ]
+      },
+      {
+        "company": "Traffle Agency",
+        "date": "January 2025 - November 2025",
+        "position": "IT Specialist and IT Operations Manager",
+        "location": "Remote",
+        "bullets": [
+          "Developed and deployed PHP-based, React-based, and Next.js-based websites integrated with internal affiliate and tracking and traffic filtering systems",
+          "Managed hosting environments, server configurations, and technical infrastructure",
+          "Oversaw IT operations to ensure smooth workflow, system stability, and timely project delivery",
+          "Coordinated technical processes between development and marketing teams to maintain operational efficiency"
+        ]
+      },
+      {
+        "company": "Selcany.com, Kennzy.com & Hexamats.com - Solidleads Ltd. Side Projects",
+        "date": "January 2022 - February 2023",
+        "position": "Ecommerce Manager",
+        "location": "Hybrid",
+        "bullets": [
+          "Managed technical operations of three e-commerce platforms, ensuring website stability, performance, and user experience",
+          "Oversaw hosting environments, frontend updates, and platform maintenance",
+          "Coordinated product management, inventory workflows, and order processing systems"
+        ]
+      },
+      {
+        "company": "Solidleads Ltd.",
+        "date": "February 2021 - April 2025",
+        "position": "IT Specialist and Affiliate Mediabuyer",
+        "location": "On-site",
+        "bullets": [
+          "Developed and deployed PHP-based websites integrated with internal affiliate and tracking systems",
+          "Managed hosting environments, server configurations, and technical infrastructure for performance campaigns",
+          "Managed high-budget advertising campaigns across Google Ads, Microsoft (Bing) Ads, Meta Ads, Kayzen, UAC, and in-app traffic sources",
+          "Optimized campaigns through audience targeting, bid strategies, funnel testing, and continuous performance analysis",
+          "Executed App Store Optimization (ASO) strategies to improve app visibility, organic traffic, and conversion rates",
+          "Monitored and scaled campaigns based on KPIs such as CPA, ROI, and lifetime value (LTV), ensuring efficient budget allocation"
+        ]
+      },
+      {
+        "company": "SM Consulting",
+        "date": "September 2020 - January 2021",
+        "position": "Full Stack Web Developer Intern",
+        "location": "On-site",
+        "bullets": [
+          "Developed web applications using C# and .NET technologies, implementing business logic and application features",
+          "Built and maintained responsive front-end interfaces using HTML, CSS, and JavaScript",
+          "Collaborated with team members to implement new functionalities, debug issues, and improve overall code quality"
+        ]
+      },
+      {
+        "company": "Zipatto Smart Home Systems",
+        "date": "December 2019 - February 2020",
+        "position": "Full Stack Web Developer Intern",
+        "location": "On-site",
+        "bullets": [
+          "Developed web applications using C# and .NET technologies, implementing business logic and application features",
+          "Built and maintained responsive front-end interfaces using HTML, CSS, and JavaScript",
+          "Collaborated with team members to implement new functionalities, debug issues, and improve overall code quality"
+        ]
+      }
+    ],
+    "education": [
+      {
+        "degree": "Master's Degree in Computer Engineering",
+        "date": "September 2021 - June 2023",
+        "school": "Odlar Yurdu University"
+      },
+      {
+        "degree": "Bachelor's Degree in Computer Sciences",
+        "date": "September 2017 - June 2021",
+        "school": "Azerbaijan Oil and Industrial University"
+      }
+    ],
+    "skills": [
+      {
+        "label": "Mobile Development",
+        "items": "Android (Kotlin), MVVM Architecture, Room Database, Retrofit, Coroutines, RESTful APIs, Hilt / Dagger (Basic), Flow / StateFlow (Basic), Firebase, Material Design, LiveData, Data Binding, Google Play Console"
+      },
+      {
+        "label": "Programming Languages",
+        "items": "Kotlin, C#(former), PHP, JavaScript, Next.js, React.js, Dart (former), Flutter (former)"
+      },
+      {
+        "label": "Development Principles",
+        "items": "Clean Code, SOLID Principles, Object-Oriented Programming (OOP), Version Control (Git)"
+      },
+      {
+        "label": "Web Development",
+        "items": "HTML5, CSS3, React.js, Next.js, Responsive Web Design, SQL, Supabase, REST API Integration"
+      },
+      {
+        "label": "AI Tools",
+        "items": "ChatGPT, Claude, Gemini, Perplexity, Cursor, Antigravity, Grok"
+      },
+      {
+        "label": "Hosting and Deployment",
+        "items": "Web Hosting Management, Domain and DNS Configuration, Production Deployment, Server and Infrastructure Monitoring, CI/CD (GitHub Actions, GitLab CI/CD), Vercel, Netlify"
+      },
+      {
+        "label": "Digital Marketing",
+        "items": "Google Ads (UAC), App Store Optimization (ASO), In-App Advertising, Conversion Tracking, Performance Monitoring (CPA, ROI, LTV)"
+      },
+      {
+        "label": "Tools",
+        "items": "Android Studio, Git, GitHub, Gradle, Microsoft Office, Google Workspace, Figma, Jira, Trello, Notion, Monday, Slack, Microsoft Teams, Google Cloud Platform"
+      }
+    ],
+    "languages": [
+      {
+        "name": "Azerbaijani",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Upper Intermediate"
+      },
+      {
+        "name": "Turkish",
+        "level": "Upper Intermediate"
+      },
+      {
+        "name": "Russian",
+        "level": "Elementary"
+      }
+    ],
+    "certifications": [
+      "Android Development – Matrix Academy",
+      "Full Stack Web Development – Millisoft"
+    ]
+  }
+}

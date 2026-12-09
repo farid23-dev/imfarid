@@ -6,10 +6,12 @@ import "../styles/floating-contact.css";
 
 export default function FloatingContact() {
   const { t } = useLanguage();
-  const [ready, setReady] = useState(false);
+  const [ready, setReady] = useState(true);
 
   useEffect(() => {
-    const timer = window.setTimeout(() => setReady(true), 600);
+    // Re-trigger entrance animation after first paint.
+    setReady(false);
+    const timer = window.setTimeout(() => setReady(true), 80);
     return () => window.clearTimeout(timer);
   }, []);
 

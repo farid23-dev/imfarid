@@ -56,6 +56,14 @@ else
   git clone --branch "$BRANCH" "$REPO_URL" "$APP_DIR"
 fi
 
+echo "==> Preparing backend deps + AVIF companions before publishing frontend..."
+if [[ -d "$APP_DIR/backend" ]]; then
+  cd "$APP_DIR/backend"
+  npm ci || npm install
+  echo "==> Generating AVIF companions for project uploads (best-effort)..."
+  npm run generate:avif || echo "AVIF companion generation skipped"
+fi
+
 echo "==> Building frontend..."
 cd "$APP_DIR/frontend"
 # Preserve existing production env if present
@@ -74,7 +82,6 @@ fi
 echo "==> Restarting backend if present..."
 if [[ -d "$APP_DIR/backend" ]]; then
   cd "$APP_DIR/backend"
-  npm ci || npm install
   if command -v pm2 >/dev/null 2>&1; then
     pm2 restart imfarid-api --update-env 2>/dev/null || pm2 restart all --update-env 2>/dev/null || true
     pm2 save 2>/dev/null || true

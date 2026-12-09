@@ -3,9 +3,13 @@ import { Link } from "react-router-dom";
 import { fetchProjects } from "../api";
 import Footer from "../components/Footer";
 import LikeButton from "../components/LikeButton";
+import ProjectThumb from "../components/ProjectThumb";
 import { useLanguage } from "../i18n/LanguageContext";
 import { projectCanVisitSite } from "../utils/projectCategories";
 import "../styles/projects-page.css";
+
+/** First row is typically above the fold on common breakpoints — keep those eager for LCP. */
+const EAGER_THUMB_COUNT = 2;
 
 export default function ProjectsPage() {
   const { t, localize } = useLanguage();
@@ -112,7 +116,11 @@ export default function ProjectsPage() {
                         </div>
                       )}
                       {project.cover_image || project.image ? (
-                        <img src={project.cover_image || project.image} alt={title} />
+                        <ProjectThumb
+                          src={project.cover_image || project.image}
+                          alt={title}
+                          loading={index < EAGER_THUMB_COUNT ? "eager" : "lazy"}
+                        />
                       ) : (
                         <div className="projects-page__card-placeholder">
                           <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">

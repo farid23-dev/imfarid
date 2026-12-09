@@ -41,43 +41,64 @@ router.post("/", authMiddleware, upload.single("image"), async (req, res) => {
       return res.status(400).json({ error: "No image file provided" });
     }
 
-    const filename = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}.webp`;
-    const webpBuffer = await sharp(req.file.buffer)
-      .resize(1600, 1600, {
-        fit: "inside",
-        withoutEnlargement: true,
-      })
-      .webp({ quality: 80 })
-      .toBuffer();
+    const baseName = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const webpFilename = `${baseName}.webp`;
+    const avifFilename = `${baseName}.avif`;
+
+    const resized = sharp(req.file.buffer).resize(1600, 1000, {
+      fit: "inside",
+      withoutEnlargement: true,
+    });
+
+    const [webpBuffer, avifBuffer] = await Promise.all([
+      resized.clone().webp({ quality: 78 }).toBuffer(),
+      resized.clone().avif({ quality: 55, effort: 4 }).toBuffer(),
+    ]);
+
+    const uploadPair = async (uploader) => {
+      await uploader(webpFilename, webpBuffer, "image/webp");
+      try {
+        await uploader(avifFilename, avifBuffer, "image/avif");
+      } catch (avifError) {
+        console.warn("AVIF companion upload skipped:", avifError.message);
+      }
+    };
 
     if (supabase) {
-      const { error } = await supabase.storage
-        .from(STORAGE_BUCKET)
-        .upload(filename, webpBuffer, {
-          contentType: "image/webp",
-          upsert: false,
+      try {
+        await uploadPair(async (filename, buffer, contentType) => {
+          const { error } = await supabase.storage
+            .from(STORAGE_BUCKET)
+            .upload(filename, buffer, {
+              contentType,
+              upsert: false,
+            });
+          if (error) throw error;
         });
 
-      if (!error) {
-        const { data } = supabase.storage.from(STORAGE_BUCKET).getPublicUrl(filename);
+        const { data } = supabase.storage.from(STORAGE_BUCKET).getPublicUrl(webpFilename);
         return res.json({
           success: true,
           url: data.publicUrl,
-          filename,
+          filename: webpFilename,
+          avifFilename,
           storage: "supabase",
         });
+      } catch (error) {
+        console.warn("Supabase storage upload failed, using local disk:", error.message);
       }
-
-      console.warn("Supabase storage upload failed, using local disk:", error.message);
     }
 
-    await saveLocally(webpBuffer, filename);
-    const url = `${req.protocol}://${req.get("host")}/uploads/${filename}`;
+    await uploadPair(async (filename, buffer) => {
+      await saveLocally(buffer, filename);
+    });
+    const url = `${req.protocol}://${req.get("host")}/uploads/${webpFilename}`;
 
     res.json({
       success: true,
       url,
-      filename,
+      filename: webpFilename,
+      avifFilename,
       storage: "local",
     });
   } catch (error) {

@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { fetchFeaturedProjects } from "../api";
 import { useLanguage } from "../i18n/LanguageContext";
 import LikeButton from "./LikeButton";
+import ProjectThumb from "./ProjectThumb";
 import { projectCanVisitSite } from "../utils/projectCategories";
 import "../styles/projects.css";
 
@@ -80,7 +81,13 @@ export default function Projects() {
                     style={{ animationDelay: `${0.1 + index * 0.1}s` }}
                   >
                     <div className="projects__image">
-                      <img src={project.image || project.cover_image} alt={title} />
+                      {(project.image || project.cover_image) && (
+                        <ProjectThumb
+                          src={project.image || project.cover_image}
+                          alt={title}
+                          loading="lazy"
+                        />
+                      )}
                       {(project.expired || project.for_sale) && (
                         <div className="projects__badges">
                           {project.for_sale && (

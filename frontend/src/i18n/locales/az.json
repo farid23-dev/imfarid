@@ -185,7 +185,13 @@
     "androidTitle": "Android Developer CV",
     "androidDesc": "Android-odaklı profil — Kotlin, MVVM, Room, Retrofit — full-stack veb təcrübəsi ilə.",
     "igamingTitle": "iGaming CV",
-    "igamingDesc": "iGaming media buyer və affiliate performance profili — acquisition funnelləri, izləmə və pullu media."
+    "igamingDesc": "iGaming media buyer və affiliate performance profili — acquisition funnelləri, izləmə və pullu media.",
+    "summaryTitle": "Peşəkar xülasə",
+    "experienceTitle": "Peşəkar təcrübə",
+    "educationTitle": "Təhsil",
+    "skillsTitle": "Texniki bacarıqlar",
+    "languagesTitle": "Dillər",
+    "certsTitle": "Sertifikatlar"
   },
   "servicesPage": {
     "label": "Nə edirəm",

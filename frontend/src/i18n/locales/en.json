@@ -185,7 +185,13 @@
     "androidTitle": "Android Developer CV",
     "androidDesc": "Android-first profile — Kotlin, MVVM, Room, Retrofit — with full-stack web experience as support.",
     "igamingTitle": "iGaming CV",
-    "igamingDesc": "iGaming media buyer and affiliate performance profile — acquisition funnels, tracking, and paid media."
+    "igamingDesc": "iGaming media buyer and affiliate performance profile — acquisition funnels, tracking, and paid media.",
+    "summaryTitle": "Professional Summary",
+    "experienceTitle": "Professional Experience",
+    "educationTitle": "Education",
+    "skillsTitle": "Technical Skills",
+    "languagesTitle": "Languages",
+    "certsTitle": "Certifications"
   },
   "servicesPage": {
     "label": "What I Do",

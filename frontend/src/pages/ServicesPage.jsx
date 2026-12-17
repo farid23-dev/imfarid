@@ -13,7 +13,7 @@ const serviceDefs = [
         <polyline points="8 6 2 12 8 18" />
       </svg>
     ),
-    technologies: ["React.js", "Next.js", "Node.js", "PHP", "Supabase", "MySQL"],
+    technologies: ["React.js", "Next.js", "PHP", "JavaScript", "Supabase", "SQL"],
   },
   {
     id: "ads",
@@ -24,7 +24,7 @@ const serviceDefs = [
         <line x1="6" y1="20" x2="6" y2="16" />
       </svg>
     ),
-    technologies: ["Google Ads", "Meta Ads", "Microsoft Ads", "Analytics", "Tag Manager"],
+    technologies: ["Google Ads", "Meta Ads", "Microsoft Bing Ads", "ASO", "CPA/ROI/LTV", "Traffic Filtering"],
   },
   {
     id: "android",
@@ -34,7 +34,7 @@ const serviceDefs = [
         <line x1="12" y1="18" x2="12.01" y2="18" />
       </svg>
     ),
-    technologies: ["Kotlin", "Android Studio", "MVVM", "Room", "Retrofit", "Coroutines"],
+    technologies: ["Kotlin", "MVVM", "Room", "Retrofit", "Coroutines", "Firebase", "Google Play Console"],
   },
   {
     id: "ops",
@@ -45,7 +45,7 @@ const serviceDefs = [
         <line x1="12" y1="17" x2="12" y2="21" />
       </svg>
     ),
-    technologies: ["Linux", "Windows Server", "Monitoring Tools", "Automation"],
+    technologies: ["Server Monitoring", "Production Deployment", "DNS", "CI/CD", "GitHub Actions"],
   },
   {
     id: "hosting",
@@ -57,7 +57,7 @@ const serviceDefs = [
         <line x1="6" y1="18" x2="6.01" y2="18" />
       </svg>
     ),
-    technologies: ["cPanel", "Linux", "Nginx", "Apache", "Docker", "Git"],
+    technologies: ["Web Hosting", "Domain & DNS", "Vercel", "Netlify", "GitLab CI/CD", "Git"],
   },
   {
     id: "tracking",
@@ -67,7 +67,7 @@ const serviceDefs = [
         <path d="M22 12A10 10 0 0 0 12 2v10z" />
       </svg>
     ),
-    technologies: ["GA4", "GTM", "Meta Pixel", "Conversion API", "Data Studio"],
+    technologies: ["Conversion Tracking", "Pixels", "Traffic Filtering", "CPA/ROI/LTV", "Landing Pages"],
   },
 ];
 

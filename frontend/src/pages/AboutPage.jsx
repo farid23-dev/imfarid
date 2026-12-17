@@ -3,16 +3,9 @@ import { Link } from "react-router-dom";
 import Certifications from "../components/Certifications";
 import Education from "../components/Education";
 import Footer from "../components/Footer";
+import { siteSkillCategories } from "../data/siteSkills";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/about-page.css";
-
-const skillGroups = [
-  { key: "frontend", items: ["React.js", "Next.js", "HTML5", "CSS3", "JavaScript", "TypeScript", "Tailwind CSS"] },
-  { key: "backend", items: ["Node.js", "Express.js", "PHP", "REST APIs", "Supabase", "MySQL", "PostgreSQL"] },
-  { key: "mobile", items: ["Kotlin", "Android", "MVVM", "Room", "Retrofit", "Coroutines"] },
-  { key: "marketing", items: ["Google Ads", "Meta Ads", "Microsoft Ads", "ASO", "Analytics", "Tracking"] },
-  { key: "devops", items: ["Git", "Linux", "Docker", "Hosting", "DNS Management", "cPanel"] },
-];
 
 export default function AboutPage() {
   const { t } = useLanguage();
@@ -106,11 +99,11 @@ export default function AboutPage() {
         <div className="about-page__skills-inner">
           <h2>{t("aboutPage.skillsTitle")}</h2>
           <div className="about-page__skills-grid">
-            {skillGroups.map((group, catIndex) => (
+            {siteSkillCategories.map((group, catIndex) => (
               <div key={group.key} className="about-page__skill-category" style={{ animationDelay: `${0.1 + catIndex * 0.1}s` }}>
                 <h3>{t(`skills.categories.${group.key}`)}</h3>
                 <div className="about-page__skill-tags">
-                  {group.items.map((skill) => (
+                  {group.skills.map((skill) => (
                     <span key={skill} className="about-page__skill-tag">{skill}</span>
                   ))}
                 </div>

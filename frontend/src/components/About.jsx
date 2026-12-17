@@ -2,19 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import { SOCIAL_LINKS } from "../constants/social";
 import TelegramIcon from "./TelegramIcon";
 import WhatsAppIcon from "./WhatsAppIcon";
+import { coreSkillTags } from "../data/siteSkills";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/about.css";
-
-const skillTags = [
-  "React.js",
-  "Next.js",
-  "PHP",
-  "Node.js",
-  "Kotlin",
-  "Google Ads",
-  "Supabase",
-  "Git",
-];
 
 export default function About() {
   const { t } = useLanguage();
@@ -150,7 +140,7 @@ export default function About() {
             <div className="about__skills">
               <h3 className="about__skills-title">{t("about.coreSkills")}</h3>
               <div className="about__skills-list">
-                {skillTags.map((skill, index) => (
+                {coreSkillTags.map((skill, index) => (
                   <span
                     key={skill}
                     className="about__skill"

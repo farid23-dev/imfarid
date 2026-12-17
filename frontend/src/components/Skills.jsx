@@ -1,41 +1,7 @@
 import { useEffect, useRef, useState } from "react";
+import { siteSkillCategories } from "../data/siteSkills";
 import { useLanguage } from "../i18n/LanguageContext";
 import "../styles/skills.css";
-
-const skillCategories = [
-  {
-    key: "programming",
-    skills: ["PHP", "JavaScript", "React.js", "Next.js", "Node.js", "Kotlin", "C#", "Dart", "Flutter"],
-  },
-  {
-    key: "principles",
-    skills: ["Clean Code", "SOLID Principles", "OOP", "Version Control (Git)", "REST API Integration"],
-  },
-  {
-    key: "web",
-    skills: ["HTML5", "CSS3", "Responsive Design", "SQL", "Supabase", "REST APIs"],
-  },
-  {
-    key: "hosting",
-    skills: ["Web Hosting", "Domain & DNS", "Production Deployment", "Server Monitoring", "CI/CD", "GitHub Actions", "GitLab CI/CD", "Vercel", "Netlify"],
-  },
-  {
-    key: "mobile",
-    skills: ["Android (Kotlin)", "MVVM", "Room Database", "Retrofit", "Coroutines", "Hilt/Dagger", "Flow/StateFlow", "Firebase", "Material Design", "LiveData", "Data Binding", "Google Play Console"],
-  },
-  {
-    key: "digitalMarketing",
-    skills: ["Google Ads (UAC)", "Meta Ads", "Microsoft Ads", "App Store Optimization", "In-App Advertising", "Conversion Tracking", "Performance Monitoring", "CPA/ROI/LTV"],
-  },
-  {
-    key: "ai",
-    skills: ["ChatGPT", "Claude", "Gemini", "Perplexity", "Cursor", "Grok"],
-  },
-  {
-    key: "platforms",
-    skills: ["Git", "GitHub", "Microsoft Office", "Google Workspace", "Figma", "Jira", "Trello", "Notion", "Monday", "Slack", "Microsoft Teams", "Google Cloud", "Android Studio", "Gradle"],
-  },
-];
 
 const INITIAL_COUNT = 3;
 
@@ -64,10 +30,10 @@ export default function Skills() {
   }, []);
 
   const displayedCategories = showAll
-    ? skillCategories
-    : skillCategories.slice(0, INITIAL_COUNT);
+    ? siteSkillCategories
+    : siteSkillCategories.slice(0, INITIAL_COUNT);
 
-  const hasMore = skillCategories.length > INITIAL_COUNT;
+  const hasMore = siteSkillCategories.length > INITIAL_COUNT;
 
   return (
     <section ref={sectionRef} className={`skills ${visible ? "is-visible" : ""}`}>

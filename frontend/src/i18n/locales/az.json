@@ -179,16 +179,13 @@
   "cvPage": {
     "label": "CV",
     "title": "CV-lərimə bax",
-    "subtitle": "İki fokuslanmış versiya — rola uyğun olanı seçin, burada baxın və PDF kimi yükləyin.",
+    "subtitle": "Üç fokuslanmış versiya — rola uyğun olanı seçin.",
     "itTitle": "IT və Full-Stack CV",
     "itDesc": "IT mütəxəssisi və full-stack veb developer profili — hostinq, izləmə, React/Next.js və əməliyyatlar.",
     "androidTitle": "Android Developer CV",
     "androidDesc": "Android-odaklı profil — Kotlin, MVVM, Room, Retrofit — full-stack veb təcrübəsi ilə.",
-    "openFull": "Tam səhifəni aç",
-    "downloadPdf": "PDF yüklə",
-    "preparing": "Hazırlanır…",
-    "printHint": "Çap pəncərəsində “Save as PDF” / “PDF kimi saxla” seçin.",
-    "downloadError": "Çap pəncərəsi açıla bilmədi. “Tam səhifəni aç” ilə açın və oradan çap edin."
+    "igamingTitle": "iGaming CV",
+    "igamingDesc": "iGaming media buyer və affiliate performance profili — acquisition funnelləri, izləmə və pullu media."
   },
   "servicesPage": {
     "label": "Nə edirəm",
@@ -381,8 +378,8 @@
       "description": "Interaktiv ROAS / break-even CPA kalkulyatoru və 8 məqamlıq GTM konversiya izləmə hazırlıq checklisti."
     },
     "cv": {
-      "title": "CV — Farid İsmayılov | IT və Android",
-      "description": "Farid İsmayılovun IT/full-stack və Android developer CV versiyalarına baxın və PDF kimi yükləyin."
+      "title": "CV — Farid İsmayılov | IT, Android və iGaming",
+      "description": "Farid İsmayılovun IT/full-stack, Android və iGaming CV versiyalarına baxın."
     }
   },
   "toolsPage": {

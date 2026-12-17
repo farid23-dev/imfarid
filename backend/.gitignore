@@ -3,5 +3,4 @@ node_modules
 uploads/
 src/data/contact-messages.json
 src/data/likes.json
-src/data/cvs.json
 src/data/page-views.json
